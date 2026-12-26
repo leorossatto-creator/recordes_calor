@@ -1,0 +1,321 @@
+﻿teste;caso;medida;valor
+bases;painel, 1970-2025;dia_mais_quente_na_ultima_decada_pct;64,2
+bases;painel, 1970-2025;esperado_pct;17,86
+bases;painel, 1970-2025;razao_mensal;3,704
+bases;painel, 1970-2025;razao_absoluta;4,441
+bases;painel, 1970-2025;razao_da_media;3,49
+bases;ERA5-Land sem ajuste, 1970-2025;dia_mais_quente_na_ultima_decada_pct;64,02
+bases;ERA5-Land sem ajuste, 1970-2025;esperado_pct;17,86
+bases;ERA5-Land sem ajuste, 1970-2025;razao_mensal;3,704
+bases;ERA5-Land sem ajuste, 1970-2025;razao_absoluta;4,448
+bases;sem o último dia de nenhum mês, 1970-2025;dia_mais_quente_na_ultima_decada_pct;63,68
+bases;sem o último dia de nenhum mês, 1970-2025;esperado_pct;17,86
+bases;sem o último dia de nenhum mês, 1970-2025;razao_mensal;3,725
+bases;sem o último dia de nenhum mês, 1970-2025;razao_absoluta;4,44
+bases;sem o último dia de nenhum mês, 1970-2025;razao_da_media;3,434
+bases;BR-DWGD, 1970-2023;dia_mais_quente_na_ultima_decada_pct;79,89
+bases;BR-DWGD, 1970-2023;esperado_pct;18,52
+bases;BR-DWGD, 1970-2023;razao_mensal;3,777
+bases;BR-DWGD, 1970-2023;razao_absoluta;7,191
+bases;BR-DWGD, 1970-2023;razao_da_media;3,65
+bases;painel, 1970-2023;dia_mais_quente_na_ultima_decada_pct;71,92
+bases;painel, 1970-2023;esperado_pct;18,52
+bases;painel, 1970-2023;razao_mensal;3,632
+bases;painel, 1970-2023;razao_absoluta;5,751
+bases;painel, 1970-2023;razao_da_media;3,319
+blocos;1 ano(s);razao_mensal_p2_5;0,3714
+blocos;1 ano(s);razao_mensal_p97_5;1,973
+blocos;1 ano(s);razao_mensal_maior;2,935
+blocos;1 ano(s);sorteios_iguais_ou_maiores;0
+blocos;1 ano(s);ultima_decada_p2_5_pct;2,424
+blocos;1 ano(s);ultima_decada_p97_5_pct;44,02
+blocos;1 ano(s);ultima_decada_sorteios_iguais_ou_maiores;0
+blocos;2 ano(s);razao_mensal_p2_5;0,2976
+blocos;2 ano(s);razao_mensal_p97_5;2,219
+blocos;2 ano(s);razao_mensal_maior;3,342
+blocos;2 ano(s);sorteios_iguais_ou_maiores;0
+blocos;2 ano(s);ultima_decada_p2_5_pct;1,634
+blocos;2 ano(s);ultima_decada_p97_5_pct;45,35
+blocos;2 ano(s);ultima_decada_sorteios_iguais_ou_maiores;3
+blocos;3 ano(s);razao_mensal_p2_5;0,2802
+blocos;3 ano(s);razao_mensal_p97_5;2,28
+blocos;3 ano(s);razao_mensal_maior;3,694
+blocos;3 ano(s);sorteios_iguais_ou_maiores;0
+blocos;3 ano(s);ultima_decada_p2_5_pct;1,346
+blocos;3 ano(s);ultima_decada_p97_5_pct;49,08
+blocos;3 ano(s);ultima_decada_sorteios_iguais_ou_maiores;5
+blocos;5 ano(s);razao_mensal_p2_5;0,2414
+blocos;5 ano(s);razao_mensal_p97_5;3,013
+blocos;5 ano(s);razao_mensal_maior;3,875
+blocos;5 ano(s);sorteios_iguais_ou_maiores;12
+blocos;5 ano(s);ultima_decada_p2_5_pct;1,077
+blocos;5 ano(s);ultima_decada_p97_5_pct;59,9
+blocos;5 ano(s);ultima_decada_sorteios_iguais_ou_maiores;27
+pesos;município;dia_mais_quente_na_ultima_decada_pct;64,2
+pesos;município;razao_calor;3,704
+pesos;município;razao_frio;0,424
+pesos;município;mudanca_media_maximas_C;0,8268
+pesos;município;mudanca_setembro_C;1,73
+pesos;população;dia_mais_quente_na_ultima_decada_pct;70,47
+pesos;população;razao_calor;3,681
+pesos;população;razao_frio;0,4146
+pesos;população;mudanca_media_maximas_C;0,8059
+pesos;população;mudanca_setembro_C;1,804
+pesos;área;dia_mais_quente_na_ultima_decada_pct;71,94
+pesos;área;razao_calor;4,841
+pesos;área;razao_frio;0,4856
+pesos;área;mudanca_media_maximas_C;0,9552
+pesos;área;mudanca_setembro_C;1,863
+quando;ano a ano, 1980-2024;correlacao;0,9637
+quando;mês a mês, 2015-2024;correlacao;0,931
+onde;estação a estação, 2015-2024;correlacao;0,1023
+onde;estação a estação, 2015-2024;correlacao_sem_AM;0,2361
+onde;estação a estação, 2015-2024;n;108
+onde;Amazonas;razao_estacao;1,753
+onde;Amazonas;razao_painel;7,226
+onde;Amazonas;n;5
+onde;região N;razao_estacao;3,874
+onde;região N;razao_painel;4,888
+onde;região N;n;25
+onde;região NE;razao_estacao;3,925
+onde;região NE;razao_painel;3,089
+onde;região NE;n;36
+onde;região CO;razao_estacao;5,555
+onde;região CO;razao_painel;4,31
+onde;região CO;n;11
+onde;região SE;razao_estacao;3,545
+onde;região SE;razao_painel;3,42
+onde;região SE;n;24
+onde;região S;razao_estacao;3,311
+onde;região S;razao_painel;3,56
+onde;região S;n;12
+quando;jan;razao_estacao;2,944
+quando;jan;razao_painel;2,717
+quando;fev;razao_estacao;2,387
+quando;fev;razao_painel;2,387
+quando;mar;razao_estacao;2,611
+quando;mar;razao_painel;1,62
+quando;abr;razao_estacao;2,758
+quando;abr;razao_painel;2,08
+quando;mai;razao_estacao;3,481
+quando;mai;razao_painel;2,803
+quando;jun;razao_estacao;3,931
+quando;jun;razao_painel;3,614
+quando;jul;razao_estacao;3,007
+quando;jul;razao_painel;3,285
+quando;ago;razao_estacao;4,119
+quando;ago;razao_painel;4,656
+quando;set;razao_estacao;6,758
+quando;set;razao_painel;5,812
+quando;out;razao_estacao;5,278
+quando;out;razao_painel;5,691
+quando;nov;razao_estacao;5,332
+quando;nov;razao_painel;5,879
+quando;dez;razao_estacao;4,451
+quando;dez;razao_painel;4,358
+onde;ano do dia mais quente;igual_pct;33,33
+onde;ano do dia mais quente;estacao_em_2015_2024_pct;72,22
+onde;ano do dia mais quente;painel_em_2015_2024_pct;74,07
+explicação;aquecimento;R2_entre_municipios;0,2594
+explicação;aquecimento;spearman_entre_municipios;0,5363
+explicação;aquecimento;R2_municipio_mes;0,06078
+explicação;variabilidade;R2_entre_municipios;0,003972
+explicação;variabilidade;spearman_entre_municipios;0,1273
+explicação;variabilidade;R2_municipio_mes;7,686e-05
+explicação;aquecimento dividido pela variabilidade de 1970-89;R2_entre_municipios;0,1682
+explicação;aquecimento dividido pela variabilidade de 1970-89;spearman_entre_municipios;0,4048
+explicação;aquecimento dividido pela variabilidade de 1970-89;R2_municipio_mes;0,08064
+explicação;aquecimento dividido pela variabilidade em torno da tendência;R2_entre_municipios;0,1424
+explicação;aquecimento dividido pela variabilidade em torno da tendência;spearman_entre_municipios;0,3893
+explicação;aquecimento dividido pela variabilidade em torno da tendência;R2_municipio_mes;0,06472
+meses;jan;razao;2,486
+meses;jan;ano_com_mais_recordes;2022
+meses;jan;parte_desse_ano_pct;31,44
+meses;jan;razao_sem_esse_ano;1,887
+meses;jan;mudanca_maxima_do_mes_C;0,7234
+meses;jan;variabilidade_C;1,233
+meses;fev;razao;2,396
+meses;fev;ano_com_mais_recordes;2019
+meses;fev;parte_desse_ano_pct;58,91
+meses;fev;razao_sem_esse_ano;1,097
+meses;fev;mudanca_maxima_do_mes_C;0,7188
+meses;fev;variabilidade_C;1,236
+meses;mar;razao;2,588
+meses;mar;ano_com_mais_recordes;2024
+meses;mar;parte_desse_ano_pct;32,62
+meses;mar;razao_sem_esse_ano;1,923
+meses;mar;mudanca_maxima_do_mes_C;0,5735
+meses;mar;variabilidade_C;1,197
+meses;abr;razao;2,673
+meses;abr;ano_com_mais_recordes;2016
+meses;abr;parte_desse_ano_pct;54,83
+meses;abr;razao_sem_esse_ano;1,356
+meses;abr;mudanca_maxima_do_mes_C;0,8487
+meses;abr;variabilidade_C;1,174
+meses;mai;razao;4,357
+meses;mai;ano_com_mais_recordes;2024
+meses;mai;parte_desse_ano_pct;46,82
+meses;mai;razao_sem_esse_ano;2,556
+meses;mai;mudanca_maxima_do_mes_C;0,6677
+meses;mai;variabilidade_C;1,224
+meses;jun;razao;3,821
+meses;jun;ano_com_mais_recordes;2016
+meses;jun;parte_desse_ano_pct;34,47
+meses;jun;razao_sem_esse_ano;2,811
+meses;jun;mudanca_maxima_do_mes_C;0,565
+meses;jun;variabilidade_C;1,073
+meses;jul;razao;2,817
+meses;jul;ano_com_mais_recordes;2024
+meses;jul;parte_desse_ano_pct;22,28
+meses;jul;razao_sem_esse_ano;2,414
+meses;jul;mudanca_maxima_do_mes_C;0,7549
+meses;jul;variabilidade_C;1,046
+meses;ago;razao;4,619
+meses;ago;ano_com_mais_recordes;2023
+meses;ago;parte_desse_ano_pct;33,35
+meses;ago;razao_sem_esse_ano;3,402
+meses;ago;mudanca_maxima_do_mes_C;0,9082
+meses;ago;variabilidade_C;1,108
+meses;set;razao;6,345
+meses;set;ano_com_mais_recordes;2020
+meses;set;parte_desse_ano_pct;21,75
+meses;set;razao_sem_esse_ano;5,521
+meses;set;mudanca_maxima_do_mes_C;1,766
+meses;set;variabilidade_C;1,384
+meses;out;razao;5,129
+meses;out;ano_com_mais_recordes;2020
+meses;out;parte_desse_ano_pct;51,82
+meses;out;razao_sem_esse_ano;2,748
+meses;out;mudanca_maxima_do_mes_C;1,577
+meses;out;variabilidade_C;1,367
+meses;nov;razao;3,542
+meses;nov;ano_com_mais_recordes;2023
+meses;nov;parte_desse_ano_pct;60,63
+meses;nov;razao_sem_esse_ano;1,541
+meses;nov;mudanca_maxima_do_mes_C;0,9575
+meses;nov;variabilidade_C;1,29
+meses;dez;razao;3,674
+meses;dez;ano_com_mais_recordes;2023
+meses;dez;parte_desse_ano_pct;34,12
+meses;dez;razao_sem_esse_ano;2,675
+meses;dez;mudanca_maxima_do_mes_C;1,005
+meses;dez;variabilidade_C;1,175
+margem;1980-1989;recordes;5,679e+04
+margem;1980-1989;mediana_C;0,4617
+margem;1980-1989;acima_de_1C_pct;22,97
+margem;1980-1989;acima_de_2C_pct;7,047
+margem;1980-1989;idade_mediana_anos;7
+margem;1990-1999;recordes;3,881e+04
+margem;1990-1999;mediana_C;0,3675
+margem;1990-1999;acima_de_1C_pct;15,79
+margem;1990-1999;acima_de_2C_pct;2,538
+margem;1990-1999;idade_mediana_anos;10
+margem;2000-2009;recordes;2,939e+04
+margem;2000-2009;mediana_C;0,3344
+margem;2000-2009;acima_de_1C_pct;13,6
+margem;2000-2009;acima_de_2C_pct;1,269
+margem;2000-2009;idade_mediana_anos;13
+margem;2010-2015;recordes;2,371e+04
+margem;2010-2015;mediana_C;0,4166
+margem;2010-2015;acima_de_1C_pct;19,36
+margem;2010-2015;acima_de_2C_pct;3,479
+margem;2010-2015;idade_mediana_anos;12
+margem;2016-2025;recordes;4,822e+04
+margem;2016-2025;mediana_C;0,4306
+margem;2016-2025;acima_de_1C_pct;20,46
+margem;2016-2025;acima_de_2C_pct;3,571
+margem;2016-2025;idade_mediana_anos;12
+margem;2016-2025, média de 40 sorteios;recordes;1,331e+04
+margem;2016-2025, média de 40 sorteios;mediana_C;0,3686
+margem;2016-2025, média de 40 sorteios;acima_de_1C_pct;16,18
+margem;2016-2025, média de 40 sorteios;acima_de_2C_pct;2,924
+margem;2016-2025, média de 40 sorteios;idade_mediana_anos;24,82
+modelos, recordes mensais por município em dez anos;1980-1989;esperado;8,025
+modelos, recordes mensais por município em dez anos;1980-1989;observado;10,2
+modelos, recordes mensais por município em dez anos;1980-1989;leve_mediana;9,127
+modelos, recordes mensais por município em dez anos;1980-1989;leve_p10;7,404
+modelos, recordes mensais por município em dez anos;1980-1989;leve_p90;11,54
+modelos, recordes mensais por município em dez anos;1980-1989;medio_mediana;9,127
+modelos, recordes mensais por município em dez anos;1980-1989;medio_p10;7,404
+modelos, recordes mensais por município em dez anos;1980-1989;medio_p90;11,54
+modelos, recordes mensais por município em dez anos;1980-1989;grave_mediana;9,127
+modelos, recordes mensais por município em dez anos;1980-1989;grave_p10;7,404
+modelos, recordes mensais por município em dez anos;1980-1989;grave_p90;11,54
+modelos, recordes mensais por município em dez anos;1990-1999;esperado;4,767
+modelos, recordes mensais por município em dez anos;1990-1999;observado;6,968
+modelos, recordes mensais por município em dez anos;1990-1999;leve_mediana;6,195
+modelos, recordes mensais por município em dez anos;1990-1999;leve_p10;5,227
+modelos, recordes mensais por município em dez anos;1990-1999;leve_p90;7,125
+modelos, recordes mensais por município em dez anos;1990-1999;medio_mediana;6,195
+modelos, recordes mensais por município em dez anos;1990-1999;medio_p10;5,227
+modelos, recordes mensais por município em dez anos;1990-1999;medio_p90;7,125
+modelos, recordes mensais por município em dez anos;1990-1999;grave_mediana;6,195
+modelos, recordes mensais por município em dez anos;1990-1999;grave_p10;5,227
+modelos, recordes mensais por município em dez anos;1990-1999;grave_p90;7,125
+modelos, recordes mensais por município em dez anos;2000-2009;esperado;3,403
+modelos, recordes mensais por município em dez anos;2000-2009;observado;5,276
+modelos, recordes mensais por município em dez anos;2000-2009;leve_mediana;6,886
+modelos, recordes mensais por município em dez anos;2000-2009;leve_p10;5,324
+modelos, recordes mensais por município em dez anos;2000-2009;leve_p90;7,576
+modelos, recordes mensais por município em dez anos;2000-2009;medio_mediana;6,886
+modelos, recordes mensais por município em dez anos;2000-2009;medio_p10;5,324
+modelos, recordes mensais por município em dez anos;2000-2009;medio_p90;7,576
+modelos, recordes mensais por município em dez anos;2000-2009;grave_mediana;6,886
+modelos, recordes mensais por município em dez anos;2000-2009;grave_p10;5,324
+modelos, recordes mensais por município em dez anos;2000-2009;grave_p90;7,576
+modelos, recordes mensais por município em dez anos;2010-2019;esperado;2,648
+modelos, recordes mensais por município em dez anos;2010-2019;observado;7,454
+modelos, recordes mensais por município em dez anos;2010-2019;leve_mediana;5,58
+modelos, recordes mensais por município em dez anos;2010-2019;leve_p10;4,352
+modelos, recordes mensais por município em dez anos;2010-2019;leve_p90;7,026
+modelos, recordes mensais por município em dez anos;2010-2019;medio_mediana;5,614
+modelos, recordes mensais por município em dez anos;2010-2019;medio_p10;4,424
+modelos, recordes mensais por município em dez anos;2010-2019;medio_p90;8,009
+modelos, recordes mensais por município em dez anos;2010-2019;grave_mediana;6,017
+modelos, recordes mensais por município em dez anos;2010-2019;grave_p10;4,098
+modelos, recordes mensais por município em dez anos;2010-2019;grave_p90;7,633
+modelos, recordes mensais por município em dez anos;2016-2025;esperado;2,337
+modelos, recordes mensais por município em dez anos;2016-2025;observado;8,657
+modelos, recordes mensais por município em dez anos;2016-2025;leve_mediana;4,534
+modelos, recordes mensais por município em dez anos;2016-2025;leve_p10;3,089
+modelos, recordes mensais por município em dez anos;2016-2025;leve_p90;6,044
+modelos, recordes mensais por município em dez anos;2016-2025;medio_mediana;4,709
+modelos, recordes mensais por município em dez anos;2016-2025;medio_p10;3,197
+modelos, recordes mensais por município em dez anos;2016-2025;medio_p90;5,446
+modelos, recordes mensais por município em dez anos;2016-2025;grave_mediana;4,482
+modelos, recordes mensais por município em dez anos;2016-2025;grave_p10;2,813
+modelos, recordes mensais por município em dez anos;2016-2025;grave_p90;6,226
+modelos, recordes mensais por município em dez anos;2031-2040;esperado;1,808
+modelos, recordes mensais por município em dez anos;2031-2040;leve_mediana;4,699
+modelos, recordes mensais por município em dez anos;2031-2040;leve_p10;3,027
+modelos, recordes mensais por município em dez anos;2031-2040;leve_p90;6,543
+modelos, recordes mensais por município em dez anos;2031-2040;medio_mediana;5,761
+modelos, recordes mensais por município em dez anos;2031-2040;medio_p10;3,089
+modelos, recordes mensais por município em dez anos;2031-2040;medio_p90;7,253
+modelos, recordes mensais por município em dez anos;2031-2040;grave_mediana;6,493
+modelos, recordes mensais por município em dez anos;2031-2040;grave_p10;5,338
+modelos, recordes mensais por município em dez anos;2031-2040;grave_p90;7,475
+modelos, recordes mensais por município em dez anos;2041-2050;esperado;1,571
+modelos, recordes mensais por município em dez anos;2041-2050;leve_mediana;4,971
+modelos, recordes mensais por município em dez anos;2041-2050;leve_p10;2,942
+modelos, recordes mensais por município em dez anos;2041-2050;leve_p90;8,098
+modelos, recordes mensais por município em dez anos;2041-2050;medio_mediana;5,135
+modelos, recordes mensais por município em dez anos;2041-2050;medio_p10;2,742
+modelos, recordes mensais por município em dez anos;2041-2050;medio_p90;9,128
+modelos, recordes mensais por município em dez anos;2041-2050;grave_mediana;6,866
+modelos, recordes mensais por município em dez anos;2041-2050;grave_p10;5,488
+modelos, recordes mensais por município em dez anos;2041-2050;grave_p90;8,468
+modelos;36 simulações em 2016-2025;maior_razao;3,685
+modelos;36 simulações em 2016-2025;segunda_maior;2,695
+modelos;36 simulações em 2016-2025;observado;3,704
+modelos;variabilidade da máxima do mês, C;painel;1,209
+modelos;variabilidade da máxima do mês, C;mediana;1,48
+modelos;variabilidade da máxima do mês, C;p10;1,438
+modelos;variabilidade da máxima do mês, C;p90;1,575
+modelos;mudança da máxima do mês de 1970-89 para 2006-25, C;painel;0,9221
+modelos;mudança da máxima do mês de 1970-89 para 2006-25, C;mediana;0,9361
+modelos;mudança da máxima do mês de 1970-89 para 2006-25, C;p10;0,6523
+modelos;mudança da máxima do mês de 1970-89 para 2006-25, C;p90;1,085
+El Niño;razão observada em 2016-2025;todos_os_anos;3,704
+El Niño;razão observada em 2016-2025;sem_2015_16_e_2023_24;3,258
+El Niño;razão observada em 2016-2025;sem_os_cinco_eventos_mais_fortes;3,201

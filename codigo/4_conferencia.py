@@ -3,7 +3,8 @@
 Uso: python 4_conferencia.py PASTA PASTA_DADOS
 
 Lê    PASTA/base/CONV_DATABASE.gpkg (estações convencionais, de CONV_DATABASE.zip), TA.npy, TN.npy, BR.npy
-Grava PASTA_DADOS/conferencia_estacoes.csv, uma linha por estação, e PASTA/conferencia.json, com os totais
+Grava PASTA_DADOS/conferencia_estacoes.csv, uma linha por estação, PASTA/conferencia.json, com os totais, e PASTA/estacoes.npz,
+      as máximas diárias da estação (e) e do painel (p) nos mesmos dias, com o município (mun), para 7_testes.py
 
 Entram as estações com 40 anos ou mais, desde 1970, com dados em mais de 70% dos dias. Estação e painel são comparados nos
 mesmos dias. Um mês vale com 20 dias ou mais, e o recorde é contado contra os anos anteriores em que o mês é válido."""
@@ -58,6 +59,7 @@ def mudanca(E, X, fim=2024):                          # 1970-89 -> 2006-fim, [es
     return o
 
 
+np.savez(P / 'estacoes.npz', e=EX[L], p=np.where(np.isfinite(EX[L]), PX[L], np.nan), mun=mun[L])
 hq, fr = conta(EX, PX, 1, 2015, 2024), conta(EN, PN, -1, 2015, 2024); mu, mb = mudanca(EX, PX), mudanca(EX, PB, 2023)
 rec = [float((np.nanmax(EX[e]) - np.nanmax(np.where(np.isfinite(EX[e]), PX[e], np.nan)))) for e in L]
 nb = 2023; f_ = lambda X: mensal(np.asarray(X), ano[ano <= nb] - 1970, mes[ano <= nb], nb - 1969)

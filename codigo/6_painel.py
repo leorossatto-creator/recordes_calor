@@ -1,4 +1,4 @@
-"""Monta o painel e as tabelas de dados.
+"""Monta o painel e as tabelas de dados, menos as de 4_conferencia.py e 7_testes.py.
 
 Uso: python 6_painel.py PASTA PASTA_DO_REPOSITORIO
 
@@ -8,7 +8,7 @@ import sys, json, base64, gzip, io, pathlib
 import numpy as np, pandas as pd
 from comum import *
 
-VERSAO = '0.1'
+VERSAO = '0.2'
 P, O = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]); W = AQUI / 'painel'; D = O / 'dados'
 z, r, p = [dict(np.load(P / f'{k}.npz')) for k in ('mensal', 'recordes', 'projecoes')]
 b64 = lambda a: base64.b64encode(np.ascontiguousarray(a).tobytes()).decode(); i1 = lambda a: np.round(a * 20).clip(-127, 127).astype('i1')
@@ -35,7 +35,7 @@ raz = lambda k, f: float(razao(np.array(A['BR'][k]) / len(V) / f, 2016, 2025))
 novo = p['novo'][:, :, V].mean(2); aq = np.nanmean(p['aq'][:, :, V], (2, 3))
 J = dict(v=VERSAO, nome=NOME, cod=M['cod'], pop=M['pop'], H=M['H'], pn=M['pn'], bb=b64(BB), sd=int(np.flatnonzero(COD == FN)[0]), ufs=M['ufs'],
          rh=b64(r['h'][:, 46:].sum(1).T.astype('u1')), dm=b64(i1(dm.T)), dx=b64(i1(dx.T)), va=b64(np.round(z['vr'].clip(0) * 10).astype('<u2')), da=b64(z['di'].astype('<u2')), ag=A,
-         pj=dict(nov_mun=b64(p['novo'].sum(1).astype('u1')), ob=r['nulo_h'][:, 0].round(2).tolist(), nul=r['nulo_h'][:, 1:3].round(2).tolist(), his=[T3(p['h'][1, :, j]) for j in range(5)],
+         pj=dict(nov_mun=b64(p['novo'].sum(1).astype('u1')), ob=r['nulo_h'][:, 0].round(3).tolist(), nul=r['nulo_h'][:, 1:3].round(2).tolist(), his=[T3(p['h'][1, :, j]) for j in range(5)],
                  fut=[[T3(p['h'][c, :, j]) for j in (5, 6)] for c in range(3)], nov=[T3(novo[c]) for c in range(3)], aq=[T3(aq[c]) for c in range(3)]))
 
 # página

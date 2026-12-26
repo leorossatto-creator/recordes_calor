@@ -56,10 +56,10 @@ input[type=search]{width:100%;height:40px;padding:0 12px;border:1px solid #9aa5b
 @media (max-width:560px){.w{padding:0 16px}.hero h1{font-size:33px}.le{font-size:18px}.onde{max-width:none}h2{font-size:24px}.seg{display:flex;width:100%}.seg button{flex:1;padding:4px 6px;font-size:14px}}
 </style>
 <header class="w">
-<div class="aut"><div><b>Leonardo Rossatto Queiroz</b><span>Doutor em Ciência do Sistema Terrestre (INPE)</span><a href="https://orcid.org/0000-0003-4639-8344" rel="author">ORCID 0000-0003-4639-8344</a></div><div><span>Versão 0.1, preliminar</span><span>26 de dezembro de 2026</span><a href="https://github.com/leorossatto-creator/recordes_calor">Dados e código</a><a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" rel="license">Licença CC BY 4.0</a></div></div>
+<div class="aut"><div><b>Leonardo Rossatto Queiroz</b><span>Doutor em Ciência do Sistema Terrestre (INPE)</span><a href="https://orcid.org/0000-0003-4639-8344" rel="author">ORCID 0000-0003-4639-8344</a></div><div><span>Versão 0.2, preliminar</span><span>26 de dezembro de 2026</span><a href="https://github.com/leorossatto-creator/recordes_calor">Dados e código</a><a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" rel="license">Licença CC BY 4.0</a></div></div>
 <div class="hero"><div>
 <h1>Em 64% dos municípios, o dia mais quente desde 1970 veio nos últimos dez anos</h1>
-<p class="le">Num clima estável, todos os anos teriam a mesma chance de guardar o recorde, e a última década ficaria com 18% deles. Só 2020 guarda o de 1.143 municípios.</p>
+<p class="le">Num clima estável, todos os anos teriam a mesma chance de guardar o recorde, e a última década ficaria com 18% deles. Só 2020 guarda o de 1.143 municípios, mais do que uma década inteira guardaria (995).</p>
 <p class="le">Os recordes de cada mês seguem o mesmo caminho. Em 2016–2025, os municípios bateram 3,7 vezes o número de recordes de calor que um clima estável daria.</p>
 <div class="onde"><label for="hq">E onde você mora?</label><div class="busca"><input id="hq" type="search" placeholder="Digite o nome da cidade" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hl"><ul id="hl" class="lista" role="listbox" hidden></ul></div></div></div>
 <figure><div class="chart" id="g0"></div><figcaption>Municípios pelo ano da maior temperatura máxima diária entre 1970 e 2025. A linha marca o que cada ano teria num clima estável: 99 municípios.</figcaption></figure></div>
@@ -93,6 +93,7 @@ table{border-collapse:collapse;width:100%}
 </style>
 <section><div class="w">
 <h2>O mapa dos recordes e do aquecimento</h2>
+<p style="max-width:84ch">O painel acerta quando os recordes acontecem e erra bastante onde. Nas 108 cidades com série longa do INMET, a frequência de recordes acompanha a medida ano a ano e mês a mês (correlação de 0,96 e 0,93). A contagem de cada cidade quase não acompanha (0,10). Leia o mapa e as fichas como estimativas.</p>
 <div class="lin"><div class="busca" style="flex:0 1 240px"><input id="q" type="search" placeholder="Buscar município" aria-label="Buscar município" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="ls"><ul id="ls" class="lista" role="listbox" hidden></ul></div>
 <select id="uf" aria-label="Estado"></select>
 <div class="seg" id="seg" role="group" aria-label="O que o mapa mostra"><button data-v="r">Recordes em 2016–25</button><button data-v="q">Ano do dia mais quente</button><button data-v="d">Média das máximas</button><button data-v="x">Máxima do mês</button><button data-v="p" id="bp" hidden>Até 2050</button></div>
@@ -103,7 +104,7 @@ table{border-collapse:collapse;width:100%}
 <canvas id="cv" role="img" aria-label="Mapa dos municípios do Brasil"></canvas><div class="leg" id="leg"></div><div class="tip" id="mtip"></div></div>
 <div class="ficha" aria-live="polite"><h2 id="fn"></h2><p class="rg" id="fr"></p><p id="fc" class="cinza" hidden></p>
 <div class="big"><b class="num" id="fb"></b><span id="fs"></span></div><div class="obs" id="fo"></div>
-<table class="mm"><thead id="fh"></thead><tbody id="ft"></tbody></table></div>
+<table class="mm"><thead id="fh"></thead><tbody id="ft"></tbody></table><p class="cinza" style="font-size:14px;margin-top:8px">Contas e comparações usam os valores sem arredondar.</p></div>
 </div></div></section>
 
 <section><div class="w">
@@ -128,20 +129,15 @@ table{border-collapse:collapse;width:100%}
 <section id="sproj" hidden><div class="w"><!--PROJ--></div></section>
 
 <style>
-.rol{overflow:auto;max-height:520px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.rk{font-size:15px;min-width:680px}.rk th{position:sticky;top:0;background:#fff;text-align:right;font-weight:500;color:var(--ink2);padding:9px 10px;border-bottom:1px solid var(--line);z-index:2;line-height:1.2}
-.rk td{text-align:right;padding:6px 10px;border-bottom:1px solid #eaeef2}.rk td.num{font-size:18px}.rk .l{text-align:left}.rk tbody tr{cursor:pointer}.rk tbody tr:hover{background:var(--tint)}
 .met h3{margin:20px 0 6px}.met p{max-width:80ch}
 </style>
-<section><div class="w"><h2 id="rh">Ranking dos municípios</h2>
-<div class="lin"><label for="ord">Ordenar por</label><select id="ord"><option value="r">mais recordes mensais em 2016–25</option><option value="v">dia mais quente, em °C</option><option value="d">maior alta da média das máximas</option><option value="x">maior alta da máxima do mês</option><option value="i">menos recordes mensais em 2016–25</option></select><label class="nb"><input type="checkbox" id="g100" style="width:18px;height:18px;vertical-align:-3px"> só cidades com 100 mil moradores ou mais</label></div>
-<div class="rol" tabindex="0" aria-label="Ranking dos municípios"><table class="rk"><thead><tr><th>Posição</th><th class="l">Município</th><th>Recordes mensais em 2016–25</th><th>Dia mais quente</th><th>Data</th><th>Média das máximas, mudança</th><th>Máxima do mês, mudança</th></tr></thead><tbody id="rb"></tbody></table></div>
-</div></section>
-
 <section class="met"><div class="w"><h2>Como ler e de onde vem</h2>
 <h3>O que conta como recorde</h3><p>Um recorde mensal de calor acontece quando a maior máxima diária de um mês supera a de todos os anos anteriores, desde 1970, no mesmo mês e município. São 12 chances por ano. O recorde da média compara a média das máximas do mês. O absoluto compara o dia mais quente do ano inteiro. No frio, valem a menor mínima do mês e a do ano.</p>
-<h3>O que um clima estável daria</h3><p>Sem tendência, o ano de número n numa série tem uma chance em n de superar todos os anteriores. Por isso o número de recordes cai sozinho com o tempo, e a contagem bruta engana. O painel compara cada ano com essa conta. Para saber o que caberia no acaso, os 56 anos foram embaralhados 2.000 vezes, com o país inteiro junto em cada sorteio, para preservar o fato de que municípios vizinhos batem recordes no mesmo dia. Um ano isolado varia muito. Na soma de 2016–2025, 95% dos sorteios ficam entre 0,4 e 2,0 vezes o esperado, e nenhum chega a 3,7.</p>
+<h3>O que um clima estável daria</h3><p>Quando os anos são intercambiáveis, sem tendência e sem memória de um para o outro, o ano de número n tem uma chance em n de superar todos os anteriores. Empate não conta como recorde. Por isso o número de recordes cai sozinho com o tempo, e a contagem bruta engana. O painel compara cada ano com essa conta. Para saber o que caberia no acaso, os 56 anos foram embaralhados 2.000 vezes, com o país inteiro junto em cada sorteio, para preservar o fato de que municípios vizinhos batem recordes no mesmo dia. Um ano isolado varia muito. Na soma de 2016–2025, 95% dos sorteios ficam entre 0,4 e 2,0 vezes o esperado, e nenhum chega a 3,7. Quando o sorteio embaralha blocos de cinco anos, para manter a sequência entre anos vizinhos, 12 dos 2.000 chegam lá.</p>
 <h3>Conferência</h3><p>Em 108 estações do INMET com 40 anos ou mais de dados, houve 1.035 recordes mensais de calor em 2015–2024, com 264 esperados: 3,9 vezes. O painel dá 3,7 nos mesmos lugares e dias. No BR-DWGD, outra base, a razão de 2014–2023 é 3,8, com 3,6 no painel. Com a contagem começando em 1980 em vez de 1970, a razão de 2016–2025 é 3,2.</p>
+<p>Os 64% de municípios com o dia mais quente na última década são 64,0% no ERA5-Land sem ajuste e 63,7% quando o último dia sai de todos os meses da série. No BR-DWGD, até 2023, são 80%, contra 72% no painel no mesmo período. Nas 108 estações, até 2024, são 72%, contra 74% no painel.</p>
+<p>Pela população, 71% dos brasileiros vivem em municípios assim. Pela área, eles são 72% do território, e a razão dos recordes mensais sobe de 3,7 para 4,8, porque a Amazônia pesa mais.</p>
+<p>O lugar dos recordes é o ponto fraco. A maior diferença está no Amazonas, onde cinco estações dão 1,8 vez o esperado e o painel dá 7,2. O ano do dia mais quente coincide em 33% das 108 cidades. Por isso a versão 0.2 não traz ranking de municípios.</p>
 <p>O frio é menos seguro. Nas estações, os recordes mensais de frio de 2015–2024 ficaram em 0,76 do esperado, e no painel, em 0,47. A queda aparece nas duas fontes e é menor nas estações.</p>
 <p>No mundo, uma revisão de 2025 na Nature Reviews Earth &amp; Environment (Fischer e outros) encontrou recordes absolutos de calor em terra mais de quatro vezes acima do esperado em 2016–2024. Aqui a razão é 4,4 em 2016–2025.</p>
 <h3>Dados</h3><p>Máximas e mínimas diárias do ERA5-Land por município (Zenodo <a href="https://doi.org/10.5281/zenodo.10036211">10036211</a>, <a href="https://doi.org/10.5281/zenodo.10947952">10947952</a>, <a href="https://doi.org/10.5281/zenodo.15748125">15748125</a> e <a href="https://doi.org/10.5281/zenodo.18257037">18257037</a>). As máximas foram ajustadas por quantis ao nível do BR-DWGD (<a href="https://doi.org/10.5281/zenodo.13906834">13906834</a>), o mesmo procedimento do <a href="https://leorossatto-creator.github.io/noites_quentes/brasil.html">painel das noites quentes</a>. São médias da área do município, em geral abaixo do que uma estação marca no pior ponto: a mediana da diferença no recorde absoluto é 0,9 °C. Estações: INMET, Zenodo <a href="https://doi.org/10.5281/zenodo.17634937">17634937</a>. População: Censo 2022.</p>

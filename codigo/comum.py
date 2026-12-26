@@ -34,6 +34,12 @@ def razao(freq, a, b, h=H):
     s = slice(a - Y0, b - Y0 + 1); return freq[..., s].sum(-1) / h[s].sum()
 
 
+def variabilidade(x):
+    """Desvio-padrão em torno da tendência linear, [município, mês]; x [município, ano, mês]."""
+    n = x.shape[1]; t = np.arange(n) - (n - 1) / 2; b = np.einsum('iym,y->im', x, t) / (t ** 2).sum()
+    return (x - x.mean(1, keepdims=True) - b[:, None] * t[None, :, None]).std(1, ddof=2)
+
+
 @njit(parallel=True)
 def mensal(X, ano, mes, ny):
     """Média, máximo e mínimo de cada mês, sem os dias ausentes. X [município, dia]; ano a partir de 0."""

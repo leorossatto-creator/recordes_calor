@@ -3,7 +3,7 @@
 Uso: python 2_base.py PASTA
 
 Lê    PASTA/base  arquivos de baixar/zenodo.py
-Grava PASTA/TA.npy, TN.npy   máxima ajustada e mínima do ERA5-Land, °C, [município, dia], 1970-2025
+Grava PASTA/TA.npy, TN.npy   máxima ajustada e mínima do ERA5-Land, °C, [município, dia], 1970-2025; TO.npy, a máxima sem ajuste; BR.npy, a do BR-DWGD
       PASTA/mensal.npz       am média das máximas do mês, ax maior máxima do mês, tn menor mínima do mês, [município, ano, mês];
                              vr, di valor e dia (a partir de 1970-01-01) do recorde absoluto
 
@@ -49,6 +49,6 @@ for k in range(12):
     qe, qb = [np.quantile(b[V][:, w], TQ, axis=1, method='hazen').T for b in (TX, BR)]
     c = np.flatnonzero((mes == k) & ~np.isnan(TX[V[0]])); x = TX[V][:, c].astype('f8'); o = np.empty_like(x)
     aplica(x, np.maximum.accumulate(qe + np.arange(100) * 1e-5, 1).astype('f8'), (qb - qe).astype('f8'), o); TA[np.ix_(V, c)] = o
-np.save(P / 'TA.npy', TA); np.save(P / 'TN.npy', TN); np.save(P / 'BR.npy', BR)
+np.save(P / 'TA.npy', TA); np.save(P / 'TO.npy', TX); np.save(P / 'TN.npy', TN); np.save(P / 'BR.npy', BR)
 am, ax, _ = mensal(TA, ano - Y0, mes, NY); _, _, tn = mensal(TN, ano - Y0, mes, NY); z = np.nan_to_num(TA, nan=-99)
 np.savez(P / 'mensal.npz', am=am, ax=ax, tn=tn, vr=z.max(1), di=z.argmax(1)); print('base gravada', TA.shape, np.isnan(am[V]).sum(), 'meses sem valor')

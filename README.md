@@ -6,7 +6,7 @@ Quantos recordes de temperatura cada município brasileiro bateu desde 1970, qua
 
 Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE), ORCID [0000-0003-4639-8344](https://orcid.org/0000-0003-4639-8344).
 
-Versão 0.1, preliminar, de 26 de dezembro de 2026.
+Versão 0.2, preliminar, de 26 de dezembro de 2026.
 
 ## Resultados principais
 
@@ -16,29 +16,50 @@ Versão 0.1, preliminar, de 26 de dezembro de 2026.
 | Recordes mensais de calor em 2016–2025, em relação ao esperado | 3,7 vezes | 0,4 a 2,0 vezes em 95% dos sorteios |
 | O mesmo, em 108 estações do INMET, em 2015–2024 | 3,9 vezes | 1 vez |
 
-A média das máximas subiu 0,8 °C entre 1970–89 e 2006–25. Setembro subiu 1,7 °C. Para 2016–2025, a mediana dos modelos era de 2,0 vezes o esperado no cenário médio. Para 2041–2050, eles projetam 3,2 vezes no cenário leve, 3,3 no médio e 4,4 no grave.
+A média das máximas subiu 0,8 °C entre 1970–89 e 2006–25. Setembro subiu 1,7 °C. Só 2020 guarda o dia mais quente de 1.143 municípios, mais do que os 995 esperados para uma década inteira.
+
+Para 2016–2025, a mediana dos modelos era de 2,0 vezes o esperado no cenário médio, e uma das 36 simulações empata com o observado. Para 2041–2050, eles projetam 3,2 vezes no cenário leve, 3,3 no médio e 4,4 no grave. Em contagem, são de 5,0 a 6,9 recordes por município em dez anos, contra 8,7 em 2016–2025, porque cada recorde fica mais difícil de bater.
+
+**Leia os valores de cada município como estimativas.** O painel acerta quando os recordes acontecem e erra bastante onde.
 
 ## O que há aqui
 
 | Pasta ou arquivo | Conteúdo |
 |---|---|
 | `index.html`, `uf/` | O painel e as séries mensais de cada estado |
-| `dados/` | Oito tabelas. O significado de cada campo está em [`dados/DICIONARIO.md`](dados/DICIONARIO.md) |
-| `codigo/` | Programas que baixam as bases, contam os recordes, conferem com estações, calculam as projeções e montam o painel |
+| `dados/` | Nove tabelas. O significado de cada campo está em [`dados/DICIONARIO.md`](dados/DICIONARIO.md) |
+| `codigo/` | Programas que baixam as bases, contam os recordes, conferem com estações, calculam as projeções, montam o painel e fazem os testes de robustez |
 | `CITATION.cff` | Como citar |
 
 ## Método
 
 **Recorde.** Um recorde mensal de calor acontece quando a maior máxima diária de um mês supera a de todos os anos anteriores, desde 1970, no mesmo mês e município. O recorde da média compara a média das máximas do mês. O absoluto compara o dia mais quente do ano. No frio, valem a menor mínima do mês e a do ano.
 
-**Clima estável.** Sem tendência, o ano de número n de uma série tem uma chance em n de superar todos os anteriores. O número esperado de recordes cai com o tempo, e por isso a contagem é sempre dividida por ele. A faixa do acaso vem de 2.000 embaralhamentos dos 56 anos, com o país inteiro na mesma ordem em cada sorteio, para manter a semelhança entre municípios vizinhos.
+**Clima estável.** Quando os anos são intercambiáveis, sem tendência e sem memória de um para o outro, o ano de número n tem uma chance em n de superar todos os anteriores. Empate não conta como recorde. O número esperado de recordes cai com o tempo, e por isso a contagem é sempre dividida por ele. A faixa do acaso vem de 2.000 embaralhamentos dos 56 anos, com o país inteiro na mesma ordem em cada sorteio, para manter a semelhança entre municípios vizinhos.
 
 **Base.** Máximas e mínimas diárias do ERA5-Land, média da área de cada município. As máximas são ajustadas por quantis ao nível do BR-DWGD, com dados de 2009 a março de 2024, como no estudo das [noites quentes](https://github.com/leorossatto-creator/noites_quentes).
 
 **Projeções.** Máxima diária de 12 modelos do NEX-GDDP-CMIP6 em três cenários. Os recordes são contados dentro da série de cada modelo, de 1970 a 2050.
 
+## Testes de robustez
+
+Os números estão em [`dados/testes_de_robustez.csv`](dados/testes_de_robustez.csv).
+
+| Teste | Resultado |
+|---|---|
+| Outras bases | Os 64% são 64,0% sem o ajuste por quantis. No BR-DWGD, até 2023, são 80%, contra 72% no painel. Nas 108 estações, até 2024, são 72%, contra 74% |
+| Último dia do mês fora de toda a série | 63,7% |
+| Sorteio em blocos de cinco anos | 12 de 2.000 chegam a 3,7 vezes |
+| Peso pela população e pela área | 71% e 72%. A razão mensal é 3,7 pela população e 4,8 pela área |
+| Quando: painel e estações | Correlação de 0,96 ano a ano e de 0,93 mês a mês |
+| Onde: painel e estações | Correlação de 0,10 entre as 108 estações |
+| Anos dos cinco El Niños mais fortes fora da série | 3,2 vezes |
+| Aquecimento dividido pela variabilidade | Explica de 14% a 17% da diferença entre municípios, contra 26% do aquecimento bruto |
+| Margem dos recordes mensais | Mediana de 0,43 °C em 2016–2025, contra 0,37 °C nos sorteios |
+
 ## Limites
 
+- **Onde os recordes acontecem.** A contagem de cada município quase não acompanha a da estação. A maior diferença está no Amazonas: cinco estações dão 1,8 vez o esperado, e o painel, 7,2. O ano do dia mais quente coincide em 33% das 108 cidades. Por isso o painel não traz ranking.
 - **Dias retirados.** Nos arquivos municipais do ERA5-Land de 2024 e 2025, o último dia de cada mês tem uma só hora de dados, com máxima e mínima iguais em todos os municípios. Esses 24 dias ficam fora.
 - **Início em 1970.** O ERA5-Land dos anos 1960 é quente demais em relação às estações, e 1961 fica 1,4 °C acima da diferença habitual. Incluir esses anos esconderia recordes posteriores.
 - **Aquecimento em °C.** Nas estações, a média das máximas subiu 1,2 °C, contra 0,8 °C no painel nos mesmos dias.
@@ -58,7 +79,8 @@ A média das máximas subiu 0,8 °C entre 1970–89 e 2006–25. Setembro subiu 
 | `3_recordes.py` | `mensal.npz` | Recordes e faixa do acaso |
 | `4_conferencia.py` | Base e estações | `dados/conferencia_estacoes.csv` |
 | `5_projecoes.py` | Modelos | Recordes projetados |
-| `6_painel.py` | Saídas anteriores e `painel/` | `index.html`, `uf/` e as outras tabelas |
+| `6_painel.py` | Saídas anteriores e `painel/` | `index.html`, `uf/` e sete tabelas |
+| `7_testes.py` | Saídas dos programas 2 a 5 | `dados/testes_de_robustez.csv` |
 
 ```
 cd codigo
@@ -71,11 +93,12 @@ python 3_recordes.py PASTA
 python 4_conferencia.py PASTA ../dados
 python 5_projecoes.py PASTA
 python 6_painel.py PASTA ..
+python 7_testes.py PASTA ../dados
 ```
 
 Os downloads somam cerca de 2 GB do Zenodo e uma hora na NASA. Os cálculos levam poucos minutos em dois núcleos.
 
-Conferência em 26/12/2026. Os programas 2 a 6 e `pesos.py` foram rodados do início ao fim a partir dos arquivos baixados, e o painel e as tabelas deste repositório são a saída deles. Os dois programas de download foram testados numa pasta nova com uma amostra (16 arquivos de um modelo, quatro anos do ERA5-Land e três blocos da série longa), idêntica à usada no estudo.
+Conferência em 26/12/2026. Os programas 2 a 7 e `pesos.py` foram rodados do início ao fim a partir dos arquivos baixados, e o painel e as tabelas deste repositório são a saída deles. Os dois programas de download foram testados numa pasta nova com uma amostra (16 arquivos de um modelo, quatro anos do ERA5-Land e três blocos da série longa), idêntica à usada no estudo.
 
 ## Fontes
 
@@ -87,8 +110,14 @@ Conferência em 26/12/2026. Os programas 2 a 6 e `pesos.py` foram rodados do in�
 | Modelos climáticos | NEX-GDDP-CMIP6, NASA (NCCS THREDDS) |
 | População e malha municipal | IBGE, Censo 2022 e malha de 2025, na versão simplificada do painel das noites quentes |
 
+## Versões
+
+**0.2** (26/12/2026). Entram os testes de robustez. O ranking de municípios sai, porque a comparação com as estações mostrou que a contagem de cada cidade é pouco precisa, e o aviso passa a acompanhar o mapa e as fichas. As projeções ganham a leitura em contagem, e o texto delas foi refeito. Os valores são os mesmos da 0.1.
+
+**0.1** (26/12/2026). Primeira versão.
+
 ## Como citar
 
-QUEIROZ, Leonardo Rossatto. **Recordes de calor nos municípios do Brasil, 1970 a 2050**. Versão 0.1, preliminar. 2026. Disponível em: https://leorossatto-creator.github.io/recordes_calor/.
+QUEIROZ, Leonardo Rossatto. **Recordes de calor nos municípios do Brasil, 1970 a 2050**. Versão 0.2, preliminar. 2026. Disponível em: https://leorossatto-creator.github.io/recordes_calor/.
 
 Licença [CC BY 4.0](LICENSE).

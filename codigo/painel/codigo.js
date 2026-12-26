@@ -54,7 +54,7 @@ function opts(s,br){h('option',s,br).value='';UL.slice().sort(function(a,b){retu
 opts($('uf1'),'Brasil inteiro');opts($('uf'),'Brasil inteiro');$('uf1').addEventListener('change',function(){L1=this.value||'BR';leg1();r1()});leg1();
 
 /* 2. mapa */
-var S={u:'',i:-1,m:'r',k:0,c:1},GU={};
+var S={u:'',i:-1,m:'d',k:0,c:1},GU={};
 var CR=[[3,'#f1ead0','0 a 2'],[6,'#f8d893','3'],[9,'#f0a860','6'],[12,'#dd6b4d','9'],[15,'#a93a5c','12'],[999,'#5a2263','15 ou mais']],CR1=[[1,'#f1ead0','0'],[2,'#f5c77c','1'],[3,'#dd6b4d','2'],[4,'#a93a5c','3'],[999,'#5a2263','4 ou mais']];
 var CQ=[[1990,'#d7dee6','antes de 1990'],[2000,'#f3e3b3','1990'],[2010,'#f5c77c','2000'],[2016,'#ea8a55','2010'],[2021,'#c0432f','2016'],[2099,'#6d1f4f','2021 a 2025']];
 var CD=[[-.25,'#7fb0cf','caiu'],[.25,'#e4e5e6','−0,25'],[.75,'#f6d2ab','+0,25'],[1.25,'#eda673','+0,75'],[1.75,'#d96c52','+1,25'],[2.5,'#ad3a57','+1,75'],[99,'#67245d','+2,5 ou mais']];
@@ -98,8 +98,8 @@ obs([[d1(raz(g.h,g.n,12))+'×','recordes mensais de calor em 2016–25, em rela�
 cab(['Mês','Média das máximas, 1970–89','2006–25','Mudança','Recordes em 2016–25']);var ph=de8(g.ph);for(m=0;m<12;m++){s=0;for(i=46;i<56;i++)s+=ph[i*12+m]/200;linha(B,[MES[m],d1(g.tm[m]),d1(g.tm[m]+g.am[m]),sg(g.am[m]),d1(s/h10)+'×'])}cal();return}
 var q=S.i,nr=soma(RH,q);$('fn').textContent=D.nome[q];$('fr').textContent=U[UFde[q]].n+', '+mil(D.pop[q])+' moradores em 2022';
 if(q===SD){$('fb').textContent='';$('fs').textContent='A grade do ERA5-Land não cobre esta ilha.';$('fo').textContent='';$('fh').textContent='';return}
-$('fb').textContent=d1(VA[q]/10)+' °C';$('fs').textContent='no dia mais quente desde 1970, em '+dlong(DA[q]);
-var l=[[String(nr),(nr===1?'recorde mensal':'recordes mensais')+' de calor em 2016–25. Num clima estável seriam '+d1(EXP)],[sg(mud(DM,q,0))+' °C','na média das máximas, de 1970–89 para 2006–25']];if(PN)l.push([PN[S.c*N+q]+' de 12','modelos preveem novo recorde absoluto até 2050, no cenário '+['leve','médio','grave'][S.c]]);obs(l);
+$('fb').textContent=d1(VA[q]/10)+' °C';$('fs').textContent='no dia mais quente desde 1970, em '+dlong(DA[q])+'. Estimativa para a média da área do município: uma estação na cidade costuma marcar mais.';
+var l=[[String(nr),(nr===1?'recorde mensal':'recordes mensais')+' de calor em 2016–25, estimativa pouco precisa. Num clima estável seriam '+d1(EXP)],[sg(mud(DM,q,0))+' °C','na média das máximas, de 1970–89 para 2006–25']];if(PN)l.push([PN[S.c*N+q]+' de 12','modelos preveem novo recorde absoluto até 2050, no cenário '+['leve','médio','grave'][S.c]]);obs(l);
 carrega(UFde[q],function(){if(S.i!==q)return;B.textContent='';var a=serieM(q,'m'),x=serieM(q,'x');cab(['Mês','Média das máximas, 1970–89','2006–25','Mudança','Maior máxima do mês']);for(var m=0;m<12;m++){var s=0,y,bi=0;for(y=36;y<56;y++)s+=a.v[y*12+m];for(y=1;y<56;y++)if(x.r[y*12+m])bi=y;linha(B,[MES[m],d1(a.b[m]),d1(s/20),sg(s/20-a.b[m]),{t:d1(x.v[bi*12+m]),s:String(1970+bi)}])}cal()})}
 
 /* 3. calendário */
@@ -118,17 +118,12 @@ for(var m=0;m<12;m++){var x=l+m*cw+cw/2;barra(x-bw-1,bw,Y(0),Y(g.am[m]),{fill:'#
 var o=el('rect',{x:l,y:0,width:w-l,height:ht-b,fill:'transparent'},s);o.addEventListener('pointermove',function(e){var m=Math.floor((e.clientX-B.getBoundingClientRect().left-l)/cw);if(m<0||m>11)return some(t);dica(e,B,t,[{t:MES[m]},{b:sg(g.am[m])+' °C',t:'média das máximas'},{b:sg(g.ax[m])+' °C',t:'máxima absoluta do mês'}])});o.addEventListener('pointerleave',function(){some(t)})});
 $('rg').addEventListener('change',function(){RGN=this.value;r3()});
 
-/* ranking */
-function rank(){var o=$('ord').value,g1=$('g100').checked,a=S.u?U[S.u].a:0,b=S.u?U[S.u].b:N,L=[];for(var g=a;g<b;g++)if(g!==SD&&(!g1||D.pop[g]>=1e5))L.push([g,soma(RH,g),VA[g],mud(DM,g,0),mud(DX,g,0)]);var c={r:1,v:2,d:3,x:4,i:1}[o],q=o==='i'?1:-1;L.sort(function(x,y){return q*(x[c]-y[c])||y[2]-x[2]});$('rh').textContent='Ranking dos municípios: '+(S.u?U[S.u].n:'Brasil');var B=$('rb');B.textContent='';L.slice(0,150).forEach(function(r,i){var t=h('tr',B);t.tabIndex=0;t.dataset.g=r[0];h('td',t,i+1,'num');h('td',t,D.nome[r[0]]+' ('+UFde[r[0]]+')','l');h('td',t,r[1],'num');h('td',t,d1(r[2]/10)+' °C','num');h('td',t,dcurta(DA[r[0]]),'num');h('td',t,sg(r[3])+' °C','num');h('td',t,sg(r[4])+' °C','num')})}
-$('ord').addEventListener('change',rank);$('g100').addEventListener('change',rank);
 function ir(g){sel(g);cv.parentNode.parentNode.scrollIntoView({block:'start',behavior:'smooth'})}
-$('rb').addEventListener('click',function(e){var t=e.target.closest('tr');if(t)ir(+t.dataset.g)});$('rb').addEventListener('keydown',function(e){if(e.key==='Enter')ir(+e.target.closest('tr').dataset.g)});
-
 /* estado da página */
 function slug(x){return x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')}
 function guarda(){try{history.replaceState(null,'',S.i>=0?'#'+slug(D.nome[S.i])+'-'+UFde[S.i].toLowerCase():S.u?'#'+S.u.toLowerCase():'#')}catch(e){}}
-function sel(g){var n=UFde[g]!==S.u;S.u=UFde[g];S.i=g;pinta();ficha();if(n)rank();guarda()}
-function uf(u){S.u=u;S.i=-1;pinta();ficha();rank();guarda()}
+function sel(g){var n=UFde[g]!==S.u;S.u=UFde[g];S.i=g;pinta();ficha();guarda()}
+function uf(u){S.u=u;S.i=-1;pinta();ficha();guarda()}
 $('uf').addEventListener('change',function(){uf(this.value)});$('vb').addEventListener('click',function(){uf('')});
 $('seg').addEventListener('click',function(e){var b=e.target.closest('button');if(b){S.m=b.dataset.v;pinta()}});
 h('option',$('mes'),'Ano todo').value=0;MES.forEach(function(m,i){h('option',$('mes'),m[0].toUpperCase()+m.slice(1)).value=i+1});$('mes').addEventListener('change',function(){S.k=+this.value;pinta()});
