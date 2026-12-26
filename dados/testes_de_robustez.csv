@@ -326,6 +326,33 @@ modelos;mudança da máxima do mês de 1970-89 para 2006-25, C;p90;1,085
 El Niño;razão observada em 2016-2025;todos_os_anos;3,704
 El Niño;razão observada em 2016-2025;sem_2015_16_e_2023_24;3,258
 El Niño;razão observada em 2016-2025;sem_os_cinco_eventos_mais_fortes;3,201
+modelos;2016-2025 sem os 0 anos com mais recordes de cada série;observado;3,704
+modelos;2016-2025 sem os 0 anos com mais recordes de cada série;mediana;2,015
+modelos;2016-2025 sem os 0 anos com mais recordes de cada série;p10;1,368
+modelos;2016-2025 sem os 0 anos com mais recordes de cada série;p90;2,33
+modelos;2016-2025 sem os 0 anos com mais recordes de cada série;maior_das_36;3,685
+modelos;2016-2025 sem os 1 anos com mais recordes de cada série;observado;3,415
+modelos;2016-2025 sem os 1 anos com mais recordes de cada série;mediana;1,534
+modelos;2016-2025 sem os 1 anos com mais recordes de cada série;p10;1,155
+modelos;2016-2025 sem os 1 anos com mais recordes de cada série;p90;1,856
+modelos;2016-2025 sem os 1 anos com mais recordes de cada série;maior_das_36;3,059
+modelos;2016-2025 sem os 2 anos com mais recordes de cada série;observado;3,108
+modelos;2016-2025 sem os 2 anos com mais recordes de cada série;mediana;1,214
+modelos;2016-2025 sem os 2 anos com mais recordes de cada série;p10;1,023
+modelos;2016-2025 sem os 2 anos com mais recordes de cada série;p90;1,584
+modelos;2016-2025 sem os 2 anos com mais recordes de cada série;maior_das_36;2,468
+modelos;2016-2025 sem os 3 anos com mais recordes de cada série;observado;2,778
+modelos;2016-2025 sem os 3 anos com mais recordes de cada série;mediana;1,061
+modelos;2016-2025 sem os 3 anos com mais recordes de cada série;p10;0,8515
+modelos;2016-2025 sem os 3 anos com mais recordes de cada série;p90;1,301
+modelos;2016-2025 sem os 3 anos com mais recordes de cada série;maior_das_36;2,252
+modelos;2016-2025 sem os 4 anos com mais recordes de cada série;observado;2,392
+modelos;2016-2025 sem os 4 anos com mais recordes de cada série;mediana;0,8375
+modelos;2016-2025 sem os 4 anos com mais recordes de cada série;p10;0,6009
+modelos;2016-2025 sem os 4 anos com mais recordes de cada série;p90;1,031
+modelos;2016-2025 sem os 4 anos com mais recordes de cada série;maior_das_36;1,982
+modelos;parte dos recordes de 2016-2025 nos dois anos com mais recordes, pct;observado;31,9
+modelos;parte dos recordes de 2016-2025 nos dois anos com mais recordes, pct;mediana;48,62
 áreas;país inteiro;n;5570
 áreas;país inteiro;razao_peso_municipio;3,704
 áreas;país inteiro;dia_mais_quente_pct_peso_municipio;64,2
@@ -403,14 +430,23 @@ escala;meses seguidos;correlacao_540_meses_1980_2024;0,9085
 escala;uma cidade;n;108
 escala;uma cidade;correlacao_no_tempo_mediana;0,5588
 escala;uma cidade;correlacao_entre_lugares;0,1023
+escala;uma cidade;p2_5;-0,08842
+escala;uma cidade;p97_5;0,2857
+escala;uma cidade;valor_p;0,2899
 escala;uma cidade;diferenca_mediana_da_razao_pct;37,5
 escala;estado com três estações ou mais;n;13
 escala;estado com três estações ou mais;correlacao_no_tempo_mediana;0,8238
 escala;estado com três estações ou mais;correlacao_entre_lugares;-0,4073
+escala;estado com três estações ou mais;p2_5;-0,7826
+escala;estado com três estações ou mais;p97_5;0,1853
+escala;estado com três estações ou mais;valor_p;0,163
 escala;estado com três estações ou mais;diferenca_mediana_da_razao_pct;24,24
 escala;região;n;5
 escala;região;correlacao_no_tempo_mediana;0,919
 escala;região;correlacao_entre_lugares;0,3902
+escala;região;p2_5;-0,7504
+escala;região;p97_5;0,9466
+escala;região;valor_p;0,5536
 escala;região;diferenca_mediana_da_razao_pct;21,58
 escala;país;n;1
 escala;país;correlacao_no_tempo_mediana;0,9637
@@ -443,36 +479,96 @@ escala;50 estação(ões) mais próxima(s);raio_mediano_km;1257
 escala;50 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,9468
 escala;50 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;6,493
 escala;estações a até 100 km uma da outra;pares;22
+escala;estações a até 100 km uma da outra;estacoes;33
 escala;estações a até 100 km uma da outra;correlacao_estacao_estacao;0,3592
-escala;estações a até 100 km uma da outra;p2_5;-0,07397
-escala;estações a até 100 km uma da outra;p97_5;0,6397
+escala;estações a até 100 km uma da outra;p2_5_por_estacao;-0,4657
+escala;estações a até 100 km uma da outra;p97_5_por_estacao;0,7539
+escala;estações a até 100 km uma da outra;p2_5_por_bloco;-0,4895
+escala;estações a até 100 km uma da outra;p97_5_por_bloco;0,6485
 escala;estações a até 100 km uma da outra;correlacao_painel_painel;0,6109
 escala;estações a até 150 km uma da outra;pares;65
+escala;estações a até 150 km uma da outra;estacoes;69
 escala;estações a até 150 km uma da outra;correlacao_estacao_estacao;0,006032
-escala;estações a até 150 km uma da outra;p2_5;-0,2489
-escala;estações a até 150 km uma da outra;p97_5;0,3674
+escala;estações a até 150 km uma da outra;p2_5_por_estacao;-0,3845
+escala;estações a até 150 km uma da outra;p97_5_por_estacao;0,5067
+escala;estações a até 150 km uma da outra;p2_5_por_bloco;-0,2508
+escala;estações a até 150 km uma da outra;p97_5_por_bloco;0,3848
 escala;estações a até 150 km uma da outra;correlacao_painel_painel;0,4673
 escala;estações a até 250 km uma da outra;pares;187
+escala;estações a até 250 km uma da outra;estacoes;104
 escala;estações a até 250 km uma da outra;correlacao_estacao_estacao;0,01195
-escala;estações a até 250 km uma da outra;p2_5;-0,1532
-escala;estações a até 250 km uma da outra;p97_5;0,1907
+escala;estações a até 250 km uma da outra;p2_5_por_estacao;-0,276
+escala;estações a até 250 km uma da outra;p97_5_por_estacao;0,349
+escala;estações a até 250 km uma da outra;p2_5_por_bloco;-0,2732
+escala;estações a até 250 km uma da outra;p97_5_por_bloco;0,3101
 escala;estações a até 250 km uma da outra;correlacao_painel_painel;0,3426
 escala;repetição da contagem entre meses pares e ímpares;estacao;0,7531
 escala;repetição da contagem entre meses pares e ímpares;painel;0,6126
-escala;quebras nas séries das estações, contra as três vizinhas (SNHT);estacoes_com_quebra;81
+escala;quebras nas séries das estações, contra as três vizinhas (SNHT);acima_de_8_5;81
+escala;quebras nas séries das estações, contra as três vizinhas (SNHT);acima_do_limite_com_a_memoria_de_cada_serie;52
+escala;quebras nas séries das estações, contra as três vizinhas (SNHT);autocorrelacao_mediana;0,3317
 escala;quebras nas séries das estações, contra as três vizinhas (SNHT);n;108
-escala;todas as estações;n;108
-escala;todas as estações;correlacao_do_aquecimento;0,4541
-escala;todas as estações;correlacao_dos_recordes;0,1023
-escala;terço mais homogêneo;n;36
-escala;terço mais homogêneo;correlacao_do_aquecimento;0,7379
-escala;terço mais homogêneo;correlacao_dos_recordes;0,03924
-escala;terço do meio;n;36
-escala;terço do meio;correlacao_do_aquecimento;0,5019
-escala;terço do meio;correlacao_dos_recordes;0,1882
-escala;terço menos homogêneo;n;36
-escala;terço menos homogêneo;correlacao_do_aquecimento;0,2633
-escala;terço menos homogêneo;correlacao_dos_recordes;0,08
+escala;todas as estações, mudança da média das máximas;n;108
+escala;todas as estações, mudança da média das máximas;correlacao_entre_lugares;0,4541
+escala;todas as estações, mudança da média das máximas;p2_5;0,29
+escala;todas as estações, mudança da média das máximas;p97_5;0,5923
+escala;todas as estações, mudança da média das máximas;valor_p;0,0002499
+escala;todas as estações, mudança da máxima do mês;n;108
+escala;todas as estações, mudança da máxima do mês;correlacao_entre_lugares;0,2609
+escala;todas as estações, mudança da máxima do mês;p2_5;0,07567
+escala;todas as estações, mudança da máxima do mês;p97_5;0,4287
+escala;todas as estações, mudança da máxima do mês;valor_p;0,007248
+escala;todas as estações, recordes de 2015-2024;n;108
+escala;todas as estações, recordes de 2015-2024;correlacao_entre_lugares;0,1023
+escala;todas as estações, recordes de 2015-2024;p2_5;-0,08842
+escala;todas as estações, recordes de 2015-2024;p97_5;0,2857
+escala;todas as estações, recordes de 2015-2024;valor_p;0,2849
+escala;terço mais homogêneo, mudança da média das máximas;n;36
+escala;terço mais homogêneo, mudança da média das máximas;correlacao_entre_lugares;0,7379
+escala;terço mais homogêneo, mudança da média das máximas;p2_5;0,5404
+escala;terço mais homogêneo, mudança da média das máximas;p97_5;0,8584
+escala;terço mais homogêneo, mudança da média das máximas;valor_p;0,0002499
+escala;terço mais homogêneo, mudança da máxima do mês;n;36
+escala;terço mais homogêneo, mudança da máxima do mês;correlacao_entre_lugares;0,4505
+escala;terço mais homogêneo, mudança da máxima do mês;p2_5;0,1431
+escala;terço mais homogêneo, mudança da máxima do mês;p97_5;0,6786
+escala;terço mais homogêneo, mudança da máxima do mês;valor_p;0,007998
+escala;terço mais homogêneo, recordes de 2015-2024;n;36
+escala;terço mais homogêneo, recordes de 2015-2024;correlacao_entre_lugares;0,03924
+escala;terço mais homogêneo, recordes de 2015-2024;p2_5;-0,2931
+escala;terço mais homogêneo, recordes de 2015-2024;p97_5;0,3631
+escala;terço mais homogêneo, recordes de 2015-2024;valor_p;0,8213
+escala;terço do meio, mudança da média das máximas;n;36
+escala;terço do meio, mudança da média das máximas;correlacao_entre_lugares;0,5019
+escala;terço do meio, mudança da média das máximas;p2_5;0,2076
+escala;terço do meio, mudança da média das máximas;p97_5;0,7129
+escala;terço do meio, mudança da média das máximas;valor_p;0,002499
+escala;terço do meio, mudança da máxima do mês;n;36
+escala;terço do meio, mudança da máxima do mês;correlacao_entre_lugares;0,2383
+escala;terço do meio, mudança da máxima do mês;p2_5;-0,0979
+escala;terço do meio, mudança da máxima do mês;p97_5;0,5257
+escala;terço do meio, mudança da máxima do mês;valor_p;0,1642
+escala;terço do meio, recordes de 2015-2024;n;36
+escala;terço do meio, recordes de 2015-2024;correlacao_entre_lugares;0,1882
+escala;terço do meio, recordes de 2015-2024;p2_5;-0,1496
+escala;terço do meio, recordes de 2015-2024;p97_5;0,4867
+escala;terço do meio, recordes de 2015-2024;valor_p;0,2659
+escala;terço menos homogêneo, mudança da média das máximas;n;36
+escala;terço menos homogêneo, mudança da média das máximas;correlacao_entre_lugares;0,2633
+escala;terço menos homogêneo, mudança da média das máximas;p2_5;-0,07144
+escala;terço menos homogêneo, mudança da média das máximas;p97_5;0,5447
+escala;terço menos homogêneo, mudança da média das máximas;valor_p;0,118
+escala;terço menos homogêneo, mudança da máxima do mês;n;36
+escala;terço menos homogêneo, mudança da máxima do mês;correlacao_entre_lugares;0,1784
+escala;terço menos homogêneo, mudança da máxima do mês;p2_5;-0,1594
+escala;terço menos homogêneo, mudança da máxima do mês;p97_5;0,4789
+escala;terço menos homogêneo, mudança da máxima do mês;valor_p;0,2939
+escala;terço menos homogêneo, recordes de 2015-2024;n;36
+escala;terço menos homogêneo, recordes de 2015-2024;correlacao_entre_lugares;0,08
+escala;terço menos homogêneo, recordes de 2015-2024;p2_5;-0,2553
+escala;terço menos homogêneo, recordes de 2015-2024;p97_5;0,3981
+escala;terço menos homogêneo, recordes de 2015-2024;valor_p;0,6353
+onde;ano do dia mais quente, no acaso;igual_pct;10,48
 variação;desvio nas 108 cidades, 1970-2024, C;estacoes;1,182
 variação;desvio nas 108 cidades, 1970-2024, C;painel;1,11
 variação;desvio nas 108 cidades, 1970-2024, C;era5_land_sem_ajuste;1,146
@@ -484,6 +580,39 @@ variação;razão dos recordes nas 108 cidades, 2015-2024;painel;3,737
 variação;razão dos recordes nas 108 cidades, 2015-2024;modelos_mediana;1,89
 variação;razão dos recordes nas 108 cidades, 2015-2024;modelos_menor;0,905
 variação;razão dos recordes nas 108 cidades, 2015-2024;modelos_maior;2,393
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;estacoes;3,919
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;painel;3,737
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;modelos_mediana;1,89
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;modelos_p10;1,195
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;modelos_p90;2,316
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;com_a_variabilidade_das_estacoes_mediana;2,115
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;com_a_variabilidade_das_estacoes_p10;1,372
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;com_a_variabilidade_das_estacoes_p90;2,667
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;com_a_variabilidade_do_painel_mediana;2,215
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;com_a_variabilidade_do_painel_p10;1,434
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 1;com_a_variabilidade_do_painel_p90;2,746
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;estacoes;3,919
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;painel;3,737
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;modelos_mediana;1,89
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;modelos_p10;1,195
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;modelos_p90;2,316
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;com_a_variabilidade_das_estacoes_mediana;2,145
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;com_a_variabilidade_das_estacoes_p10;1,419
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;com_a_variabilidade_das_estacoes_p90;2,788
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;com_a_variabilidade_do_painel_mediana;2,251
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;com_a_variabilidade_do_painel_p10;1,428
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 2;com_a_variabilidade_do_painel_p90;3,008
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;estacoes;3,919
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;painel;3,737
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;modelos_mediana;1,89
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;modelos_p10;1,195
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;modelos_p90;2,316
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;com_a_variabilidade_das_estacoes_mediana;2,147
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;com_a_variabilidade_das_estacoes_p10;1,427
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;com_a_variabilidade_das_estacoes_p90;2,806
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;com_a_variabilidade_do_painel_mediana;2,221
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;com_a_variabilidade_do_painel_p10;1,475
+variação;razão de 2015-2024 nas 108 cidades, curva de grau 3;com_a_variabilidade_do_painel_p90;3,001
 variação;desvio nas 108 cidades, 1970-2023, C;estacoes;1,178
 variação;desvio nas 108 cidades, 1970-2023, C;painel;1,11
 variação;desvio nas 108 cidades, 1970-2023, C;br_dwgd;1,137
@@ -491,12 +620,12 @@ variação;razão de 2016-2025 no cenário médio, curva de grau 1;observada;3,7
 variação;razão de 2016-2025 no cenário médio, curva de grau 1;modelos_mediana;2,015
 variação;razão de 2016-2025 no cenário médio, curva de grau 1;modelos_p10;1,368
 variação;razão de 2016-2025 no cenário médio, curva de grau 1;modelos_p90;2,33
-variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_observada_mediana;2,373
-variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_observada_p10;1,64
-variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_observada_p90;2,598
-variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_observada_mediana;1,904
-variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_observada_p10;1,54
-variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_observada_p90;2,316
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_do_painel_mediana;2,373
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_do_painel_p10;1,64
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_do_painel_p90;2,598
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_do_painel_mediana;1,904
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_do_painel_p10;1,54
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_do_painel_p90;2,316
 variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_as_duas_mediana;2,196
 variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_as_duas_p10;1,851
 variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_as_duas_p90;2,55
@@ -507,12 +636,12 @@ variação;razão de 2016-2025 no cenário médio, curva de grau 2;observada;3,7
 variação;razão de 2016-2025 no cenário médio, curva de grau 2;modelos_mediana;2,015
 variação;razão de 2016-2025 no cenário médio, curva de grau 2;modelos_p10;1,368
 variação;razão de 2016-2025 no cenário médio, curva de grau 2;modelos_p90;2,33
-variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_observada_mediana;2,467
-variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_observada_p10;1,684
-variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_observada_p90;2,748
-variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_observada_mediana;2,138
-variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_observada_p10;1,872
-variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_observada_p90;2,314
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_do_painel_mediana;2,467
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_do_painel_p10;1,684
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_do_painel_p90;2,748
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_do_painel_mediana;2,138
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_do_painel_p10;1,872
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_do_painel_p90;2,314
 variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_as_duas_mediana;2,568
 variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_as_duas_p10;2,216
 variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_as_duas_p90;2,764
@@ -523,12 +652,12 @@ variação;razão de 2016-2025 no cenário médio, curva de grau 3;observada;3,7
 variação;razão de 2016-2025 no cenário médio, curva de grau 3;modelos_mediana;2,015
 variação;razão de 2016-2025 no cenário médio, curva de grau 3;modelos_p10;1,368
 variação;razão de 2016-2025 no cenário médio, curva de grau 3;modelos_p90;2,33
-variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_observada_mediana;2,447
-variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_observada_p10;1,686
-variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_observada_p90;2,733
-variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_observada_mediana;2,168
-variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_observada_p10;1,741
-variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_observada_p90;2,637
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_do_painel_mediana;2,447
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_do_painel_p10;1,686
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_do_painel_p90;2,733
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_do_painel_mediana;2,168
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_do_painel_p10;1,741
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_do_painel_p90;2,637
 variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_as_duas_mediana;2,682
 variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_as_duas_p10;2,106
 variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_as_duas_p90;3,193
@@ -644,18 +773,68 @@ setembro;razão em cada ano;ano_2025;1,217
 setembro;nas estações, 2015-2024;razao;6,758
 setembro;nas estações, 2015-2024;ano_com_mais_recordes;2023
 setembro;nas estações, 2015-2024;razao_sem_esse_ano;5,784
+setembro;região N;ano_2016;0,1044
+setembro;região N;ano_2017;5,12
+setembro;região N;ano_2018;0,1089
+setembro;região N;ano_2019;4,111
+setembro;região N;ano_2020;6,12
+setembro;região N;ano_2021;1,618
+setembro;região N;ano_2022;2,238
+setembro;região N;ano_2023;20,88
+setembro;região N;ano_2024;25,06
+setembro;região N;ano_2025;7,342
 setembro;região N;razao;6,982
 setembro;região N;ano_com_mais_recordes;2024
 setembro;região N;razao_sem_esse_ano;5,121
+setembro;região NE;ano_2016;2,621
+setembro;região NE;ano_2017;0,9102
+setembro;região NE;ano_2018;1,585
+setembro;região NE;ano_2019;0
+setembro;região NE;ano_2020;0,9955
+setembro;região NE;ano_2021;16,88
+setembro;região NE;ano_2022;0,4138
+setembro;região NE;ano_2023;10,99
+setembro;região NE;ano_2024;0,06135
+setembro;região NE;ano_2025;0,9682
 setembro;região NE;razao;3,496
 setembro;região NE;ano_com_mais_recordes;2021
 setembro;região NE;razao_sem_esse_ano;2,03
+setembro;região CO;ano_2016;0,3013
+setembro;região CO;ano_2017;1,641
+setembro;região CO;ano_2018;0
+setembro;região CO;ano_2019;35,68
+setembro;região CO;ano_2020;33,13
+setembro;região CO;ano_2021;13,78
+setembro;região CO;ano_2022;0
+setembro;região CO;ano_2023;1,038
+setembro;região CO;ano_2024;7,169
+setembro;região CO;ano_2025;3,709
 setembro;região CO;razao;9,676
 setembro;região CO;ano_com_mais_recordes;2019
 setembro;região CO;razao_sem_esse_ano;6,699
+setembro;região SE;ano_2016;0,02818
+setembro;região SE;ano_2017;0
+setembro;região SE;ano_2018;0
+setembro;região SE;ano_2019;17,42
+setembro;região SE;ano_2020;19,54
+setembro;região SE;ano_2021;16,46
+setembro;região SE;ano_2022;0
+setembro;região SE;ano_2023;26,55
+setembro;região SE;ano_2024;1,715
+setembro;região SE;ano_2025;0
 setembro;região SE;razao;8,067
 setembro;região SE;ano_com_mais_recordes;2023
 setembro;região SE;razao_sem_esse_ano;6,126
+setembro;região S;ano_2016;0
+setembro;região S;ano_2017;9,511
+setembro;região S;ano_2018;0
+setembro;região S;ano_2019;21,96
+setembro;região S;ano_2020;19,91
+setembro;região S;ano_2021;3,231
+setembro;região S;ano_2022;0
+setembro;região S;ano_2023;1,723
+setembro;região S;ano_2024;9,79
+setembro;região S;ano_2025;0
 setembro;região S;razao;6,673
 setembro;região S;ano_com_mais_recordes;2019
 setembro;região S;razao_sem_esse_ano;4,924

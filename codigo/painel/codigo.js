@@ -82,8 +82,10 @@ new ResizeObserver(desenha).observe(cv.parentNode);
 function acerto(e){var r=cv.getBoundingClientRect(),x=(e.clientX-r.left-VW[4])/esc+VW[0],y=(e.clientY-r.top)/esc+VW[1],a=S.u?U[S.u].a:0,b=S.u?U[S.u].b:N;cx.save();cx.setTransform(1,0,0,1,0,0);var q=-1;for(var g=a;g<b;g++){if(!P2[g]||x<BB[g*4]||x>BB[g*4+2]||y<BB[g*4+1]||y>BB[g*4+3])continue;if(cx.isPointInPath(P2[g],x,y,'evenodd')){q=g;break}}cx.restore();return q}
 cv.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var g=acerto(e);if(g<0)return some($('mtip'));dica(e,cv.parentNode,$('mtip'),lin(g))});cv.addEventListener('pointerleave',function(){some($('mtip'))});cv.addEventListener('click',function(e){var g=acerto(e);some($('mtip'));if(g>=0)sel(g)});
 function legenda(id,c){var B=$(id);B.textContent='';c.forEach(function(x){var d=h('div',B);h('i',d).style.background=x[1];d.appendChild(document.createTextNode(x[2]))})}
+/* confiança para comparar municípios, pela conferência com as 108 estações */
+var CF={d:[3,'Confiança média para comparar municípios.',' Correlação com as estações: 0,45, e 0,74 nas séries mais homogêneas.'],x:[2,'Confiança baixa para comparar municípios.',' Correlação com as estações: 0,26, e 0,45 nas séries mais homogêneas.'],r:[1,'Confiança muito baixa para comparar municípios.',' Correlação com as estações: 0,10.'],q:[2,'Confiança baixa em cada município.',' O ano coincide com o da estação em 33% das cidades. No acaso, seriam 10%.'],p:[0,'Projeção sem medida para conferir.',' Cada modelo é contado dentro da própria série.']};
 function pinta(){prs('seg',S.m);$('mes').hidden=S.m==='q'||S.m==='p';$('cen').hidden=S.m!=='p';$('vb').hidden=!S.u;$('uf').value=S.u;var on=S.u?U[S.u].n:'Brasil',mm=S.k?', '+MES[S.k-1]:'';
-$('mt').textContent=on+': '+({r:'recordes mensais de calor em 2016–25'+mm,q:'ano do dia mais quente desde 1970',d:'mudança da média das máximas, em °C'+mm,x:'mudança da máxima absoluta do mês, em °C'+mm,p:'modelos, de 12, em que o recorde absoluto cai até 2050'})[S.m];desenha();legenda('leg',cls())}
+$('mt').textContent=on+': '+({r:'recordes mensais de calor em 2016–25'+mm,q:'ano do dia mais quente desde 1970',d:'mudança da média das máximas, em °C'+mm,x:'mudança da máxima absoluta do mês, em °C'+mm,p:'modelos, de 12, em que o recorde absoluto cai até 2050'})[S.m];var cf=CF[S.m];$('cf').textContent='';h('span',$('cf'),cf[0]?'●●●●●'.slice(0,cf[0]):'','bo');h('span',$('cf'),cf[0]?'●●●●●'.slice(cf[0]):'','vz');[].forEach.call($('cf').children,function(b){b.setAttribute('aria-hidden','true')});h('b',$('cf'),cf[1]);$('cf').appendChild(document.createTextNode(cf[2]));desenha();legenda('leg',cls())}
 
 /* ficha */
 window.RC_UF=function(o){var n=U[o.u].b-U[o.u].a;GU[o.u]={a:U[o.u].a,n:n,bm:i16(o.bm),bx:i16(o.bx),em:i8(o.em),ex:i8(o.ex),kh:de8(o.kh),km:de8(o.km),kf:de8(o.kf)}};
@@ -95,7 +97,7 @@ function obs(l){var B=$('fo');B.textContent='';l.forEach(function(x){var d=h('di
 function ficha(){var B=$('ft');B.textContent='';$('fc').hidden=true;
 if(S.i<0){var k=S.u||'BR',g=D.ag[k],s=0,i,m;for(i=46;i<56;i++)s+=g.y[i];$('fn').textContent=S.u?U[S.u].n:'Brasil';$('fr').textContent=mil(g.n)+(g.n>1?' municípios':' município')+'. Toque no mapa para abrir uma cidade.';$('fb').textContent=pct(s/g.n);$('fs').textContent='dos municípios tiveram em 2016–25 o dia mais quente desde 1970. Num clima estável, seriam 18%.';
 obs([[d1(raz(g.h,g.n,12))+'×','recordes mensais de calor em 2016–25, em relação a um clima estável'],[sg(media(g.am))+' °C','na média das máximas, de 1970–89 para 2006–25']]);
-cab(['Mês','Média das máximas, 1970–89','2006–25','Mudança','Recordes em 2016–25']);var ph=de8(g.ph);for(m=0;m<12;m++){s=0;for(i=46;i<56;i++)s+=ph[i*12+m]/200;linha(B,[MES[m],d1(g.tm[m]),d1(g.tm[m]+g.am[m]),sg(g.am[m]),d1(s/h10)+'×'])}cal();return}
+cab(['Mês','Média das máximas, 1970–89','2006–25','Mudança','Recordes em 2016–25']);for(m=0;m<12;m++){linha(B,[MES[m],d1(g.tm[m]),d1(g.tm[m]+g.am[m]),sg(g.am[m]),d1(g.mr[m])+'×'])}cal();return}
 var q=S.i,nr=soma(RH,q);$('fn').textContent=D.nome[q];$('fr').textContent=U[UFde[q]].n+', '+mil(D.pop[q])+' moradores em 2022';
 if(q===SD){$('fb').textContent='';$('fs').textContent='A grade do ERA5-Land não cobre esta ilha.';$('fo').textContent='';$('fh').textContent='';return}
 $('fb').textContent=d1(VA[q]/10)+' °C';$('fs').textContent='no dia mais quente desde 1970, em '+dlong(DA[q])+'. Estimativa para a média da área do município: uma estação na cidade costuma marcar mais.';
@@ -122,6 +124,8 @@ for(var m=0;m<12;m++){var x=l+m*cw+cw/2;barra(x-bw/2,bw,Y(0),Y(g.mr[m]),{fill:'#
 el('line',{x1:l,x2:w,y1:Y(1),y2:Y(1),stroke:'#17202c','stroke-width':1.5,'stroke-dasharray':'5 4'},s);
 var o=el('rect',{x:l,y:0,width:w-l,height:ht-b,fill:'transparent'},s);o.addEventListener('pointermove',function(e){var m=Math.floor((e.clientX-B.getBoundingClientRect().left-l)/cw);if(m<0||m>11)return some(t);dica(e,B,t,[{t:MES[m]},{b:d1(g.mr[m])+'×',t:'o esperado em 2016–25'},{b:d1(g.ms[m])+'×',t:'sem '+g.mj[m]},{t:g.mj[m]+' teve '+pct(g.mt[m])+' dos recordes'}])});o.addEventListener('pointerleave',function(){some(t)})});
 $('rg').addEventListener('change',function(){RGN=this.value;r3();r5()});
+/* 4c. setembro por região */
+[['BR','Brasil'],['R_CO','Centro-Oeste'],['R_SE','Sudeste'],['R_N','Norte'],['R_S','Sul'],['R_NE','Nordeste']].forEach(function(x){var g=D.ag[x[0]],t=h('tr',$('ts'));h('td',t,x[1]);h('td',t,d1(g.mr[8])+'×','num');h('td',t,String(g.mj[8]),'num');h('td',t,d1(g.ms[8])+'×','num')});
 
 function ir(g){sel(g);cv.parentNode.parentNode.scrollIntoView({block:'start',behavior:'smooth'})}
 /* estado da página */

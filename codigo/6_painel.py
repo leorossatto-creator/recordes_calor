@@ -8,7 +8,7 @@ import sys, json, base64, gzip, io, pathlib
 import numpy as np, pandas as pd
 from comum import *
 
-VERSAO = '0.3'
+VERSAO = '1.0'
 P, O = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]); W = AQUI / 'painel'; D = O / 'dados'
 z, r, p = [dict(np.load(P / f'{k}.npz')) for k in ('mensal', 'recordes', 'projecoes')]
 b64 = lambda a: base64.b64encode(np.ascontiguousarray(a).tobytes()).decode(); i1 = lambda a: np.round(a * 20).clip(-127, 127).astype('i1')
@@ -19,8 +19,9 @@ dm, dx = [a[:, P2].mean(1) - a[:, P1].mean(1) for a in (am, ax)]; faixa = lambda
 def lugar(k, todo=True):                              # séries de um conjunto de municípios
     q = dict(n=len(k), h=r['h'][k].sum((0, 2)).tolist(), m=r['m'][k].sum((0, 2)).tolist(), f=r['f'][k].sum((0, 2)).tolist(), a=r['a'][k].sum(0).tolist(), y=np.bincount(iy[k], minlength=NY).tolist(),
              am=dm[k].mean(0).round(2).tolist(), ax=[round(float(v), 2) for v in dx[k].mean(0)])
-    if len(k) > 400 or not todo:                      # país e regiões: razão de cada mês do ano em 2016-25, a mesma sem o ano com mais recordes, e qual é ele
-        w = r['h'][k][:, 46:].mean(0); j = w.argmax(0); h = H[46:]; q.update(mr=(w.sum(0) / h.sum()).round(3).tolist(), ms=((w.sum(0) - w.max(0)) / (h.sum() - h[j])).round(3).tolist(), mj=(2016 + j).tolist(), mt=(w.max(0) / w.sum(0)).round(3).tolist())
+    w = r['h'][k][:, 46:].mean(0); h = H[46:]; q.update(mr=(w.sum(0) / h.sum()).round(3).tolist())           # razão de cada mês do ano em 2016-25
+    if len(k) > 400 or not todo:                      # país e regiões: a mesma sem o ano com mais recordes, qual é ele e a parte dele
+        j = w.argmax(0); q.update(ms=((w.sum(0) - w.max(0)) / (h.sum() - h[j])).round(3).tolist(), mj=(2016 + j).tolist(), mt=(w.max(0) / w.sum(0)).round(3).tolist())
     if todo: q.update(b=r['b'][k].sum(0).tolist(), cm=b64(i1(am[k].mean(0) - am[k][:, P1].mean((0, 1)))), cx=b64(i1(ax[k].mean(0) - ax[k][:, P1].mean((0, 1)))), ph=b64(np.round(r['h'][k].mean(0) * 200).astype('u1')),
                       pm=b64(np.round(r['m'][k].mean(0) * 200).astype('u1')), tm=am[k][:, P1].mean((0, 1)).round(2).tolist(), tx=[round(float(v), 2) for v in ax[k][:, P1].mean((0, 1))])
     return q
