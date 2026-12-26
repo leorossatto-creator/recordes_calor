@@ -3,6 +3,7 @@
 Quantos recordes de temperatura cada município brasileiro bateu desde 1970, quanto um clima estável daria, como evoluíram mês a mês a média das máximas e a máxima absoluta, e o que 12 modelos climáticos projetam até 2050.
 
 - Painel: https://leorossatto-creator.github.io/recordes_calor/
+- DOI: [10.5281/zenodo.25667172](https://doi.org/10.5281/zenodo.25667172)
 
 Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE), ORCID [0000-0003-4639-8344](https://orcid.org/0000-0003-4639-8344).
 
@@ -128,7 +129,7 @@ Conferência em 26/12/2026. Os programas 2 a 7 e `pesos.py` foram rodados do in�
 
 ## Versões
 
-**1.0** (26/12/2026). Primeira versão com DOI. Entram setembro por região, o grau de confiança de cada mapa, os intervalos entre lugares, a reamostragem por estação, a retirada dos anos com mais recordes e os modelos com a variabilidade das estações. A 0.3 dava 81 séries com quebra, sem dizer que o número cai para 52 quando o limite considera a memória das séries, e chamava de observada a variabilidade do painel. Os valores são os mesmos.
+**1.0** (26/12/2026). Primeira versão com DOI, [10.5281/zenodo.25667173](https://doi.org/10.5281/zenodo.25667173). Entram setembro por região, o grau de confiança de cada mapa, os intervalos entre lugares, a reamostragem por estação, a retirada dos anos com mais recordes e os modelos com a variabilidade das estações. A 0.3 dava 81 séries com quebra, sem dizer que o número cai para 52 quando o limite considera a memória das séries, e chamava de observada a variabilidade do painel. Os valores são os mesmos.
 
 **0.3** (26/12/2026). Entram o gráfico de recordes por mês do ano, a concordância com as estações por escala, o resultado sem a Amazônia Legal, a comparação da variabilidade com os modelos e as margens com 2.000 sorteios. O título passa a dar o período, 2016 a 2025. A versão 0.2 dizia que o painel erra onde os recordes acontecem. Os testes novos mostram que as estações, sem homogeneização, não permitem essa conclusão, e o texto mudou. Os valores são os mesmos.
 
@@ -138,6 +139,8 @@ Conferência em 26/12/2026. Os programas 2 a 7 e `pesos.py` foram rodados do in�
 
 ## Como citar
 
-QUEIROZ, Leonardo Rossatto. **Recordes de calor nos municípios do Brasil, 1970 a 2050**. Versão 1.0. 2026. Disponível em: https://leorossatto-creator.github.io/recordes_calor/.
+QUEIROZ, Leonardo Rossatto. **Recordes de calor nos municípios do Brasil, 1970 a 2050**. Versão 1.0. Zenodo, 2026. DOI: [10.5281/zenodo.25667173](https://doi.org/10.5281/zenodo.25667173).
+
+Para citar o trabalho sem fixar a versão, use [10.5281/zenodo.25667172](https://doi.org/10.5281/zenodo.25667172), que leva sempre à mais recente.
 
 Licença [CC BY 4.0](LICENSE).

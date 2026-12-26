@@ -27,6 +27,10 @@ function caixa(id,ht,f){var B=$(id);function r(){var w=B.clientWidth;if(!w)retur
 /* barra com a ponta arredondada e a base reta */
 function barra(x,w,y0,y1,at,pa){var up=y1<y0,a=Math.abs(y1-y0),r=Math.min(3,w/2,a),d;if(a<.4)return null;d=up?'M'+x+' '+y0+'V'+(y1+r)+'Q'+x+' '+y1+' '+(x+r)+' '+y1+'H'+(x+w-r)+'Q'+(x+w)+' '+y1+' '+(x+w)+' '+(y1+r)+'V'+y0+'Z':'M'+x+' '+y0+'V'+(y1-r)+'Q'+x+' '+y1+' '+(x+r)+' '+y1+'H'+(x+w-r)+'Q'+(x+w)+' '+y1+' '+(x+w)+' '+(y1-r)+'V'+y0+'Z';at.d=d;return el('path',at,pa)}
 
+/* citação */
+(function(){var d=new Date(),M=['jan.','fev.','mar.','abr.','maio','jun.','jul.','ago.','set.','out.','nov.','dez.'];$('ac').textContent=d.getDate()+' '+M[d.getMonth()]+' '+d.getFullYear();
+$('cc').addEventListener('click',function(){var b=this,x=$('ct').textContent.replace(/\s+/g,' ').trim(),ok=function(){b.textContent='Referência copiada';setTimeout(function(){b.textContent='Copiar a referência'},2000)},no=function(){var r=document.createRange(),s=getSelection();r.selectNodeContents($('ct'));s.removeAllRanges();s.addRange(r);try{if(document.execCommand('copy'))return ok()}catch(e){}b.textContent='Texto selecionado: copie com Ctrl+C'};if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(x).then(ok,no);else no()})})();
+
 /* 0. ano do recorde absoluto */
 caixa('g0',330,function(s,w,ht,B,t){var v=D.ag.BR.y,l=34,b=26,tp=26,mx=1200,X=function(i){return l+(w-l)*i/NY},Y=function(q){return ht-b-(ht-b-tp)*q/mx},bw=(w-l)/NY-2;
 [0,400,800,1200].forEach(function(q){el('line',{x1:l,x2:w,y1:Y(q),y2:Y(q),stroke:q?'#e6eaee':'#9aa5b1'},s);el('text',{x:l-6,y:Y(q)+4,'text-anchor':'end'},s,mil(q))});
