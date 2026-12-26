@@ -1,0 +1,14 @@
+/* 5. projeções */
+if(D.pj){var PJ=D.pj,ROT=['1980–89','1990–99','2000–09','2010–19','2016–25','2031–40','2041–50'],CC=['#1f86b0','#c98500','#8a2f62'],CNM=['leve','médio','grave'];
+caixa('g4',360,function(s,w,ht,B,t){var l=34,b=30,tp=14,mx=6,X=function(j){return l+(w-l)*(j+.5)/7},Y=function(v){return tp+(ht-b-tp)*(mx-v)/mx},cw=(w-l)/7;[0,1,2,3,4,5,6].forEach(function(v){el('line',{x1:l,x2:w,y1:Y(v),y2:Y(v),stroke:v===1?'#17202c':'#dfe4ea','stroke-width':v===1?1.5:1,'stroke-dasharray':v===1?'5 4':'none'},s);el('text',{x:l-6,y:Y(v)+4,'text-anchor':'end'},s,v+'×')});
+PJ.nul.forEach(function(n,j){el('rect',{x:X(j)-cw*.4,width:cw*.8,y:Y(n[1]),height:Y(n[0])-Y(n[1]),fill:'#17202c','fill-opacity':.09,rx:3},s)});
+el('text',{x:w,y:Y(1)-6,'text-anchor':'end',style:'fill:#17202c'},s,'clima estável');
+function pt(x,v,c,r){el('line',{x1:x,x2:x,y1:Y(v[1]),y2:Y(v[2]),stroke:c,'stroke-width':3,'stroke-linecap':'round','stroke-opacity':.45},s);el('circle',{cx:x,cy:Y(v[0]),r:r||5.5,fill:c,stroke:'#fff','stroke-width':2},s)}
+PJ.his.forEach(function(v,j){pt(X(j)+cw*.17,v,'#8d99a6')});PJ.ob.forEach(function(v,j){el('circle',{cx:X(j)-cw*.17,cy:Y(v),r:7,fill:'#17202c',stroke:'#fff','stroke-width':2},s);el('text',{x:X(j)-cw*.17,y:Y(v)-13,'text-anchor':'middle',style:'fill:#17202c;font-weight:600'},s,d1(v))});
+PJ.fut.forEach(function(f,c){f.forEach(function(v,k){var x=X(5+k)+(c-1)*cw*.27;pt(x,v,CC[c],6);if(w>480)el('text',{x:x,y:Y(v[2])-8,'text-anchor':'middle',style:'fill:#17202c'},s,d1(v[0]))})});
+ROT.forEach(function(r,j){el('text',{x:X(j),y:ht-8,'text-anchor':'middle',style:w<480?'font-size:11px':''},s,w<480?r.slice(0,4)+(j===4?'–25':'s').replace(/^s$/,j===4?'':'+'):r)});
+var o=el('rect',{x:l,y:0,width:w-l,height:ht-b,fill:'transparent'},s);o.addEventListener('pointermove',function(e){var j=Math.floor((e.clientX-B.getBoundingClientRect().left-l)/cw);if(j<0||j>6)return some(t);var L=[{t:ROT[j]}],F=function(v){return ' ('+d1(v[1])+' a '+d1(v[2])+')'};if(j<5){L.push({b:d1(PJ.ob[j])+'×',t:'observado'},{b:d1(PJ.his[j][0])+'×',t:'modelos'+F(PJ.his[j])},{t:'acaso: '+d1(PJ.nul[j][0])+' a '+d1(PJ.nul[j][1])})}else PJ.fut.forEach(function(f,c){L.push({b:d1(f[j-5][0])+'×',t:'cenário '+CNM[c]+F(f[j-5])})});dica(e,B,t,L)});o.addEventListener('pointerleave',function(){some(t)})});
+var TB=$('tp');function lt(n,a){var r=h('tr',TB);h('td',r,n);a.forEach(function(x){var d=h('td',r,null,'num');d.appendChild(document.createTextNode(x[0]+' '));h('small',d,x[1])})}
+var vx=function(v){return[d1(v[0])+'×',d1(v[1])+' a '+d1(v[2])]};
+lt('Recordes mensais de calor, 2031–40',PJ.fut.map(function(f){return vx(f[0])}));lt('Recordes mensais de calor, 2041–50',PJ.fut.map(function(f){return vx(f[1])}));
+lt('Municípios com novo recorde absoluto até 2050',PJ.nov.map(function(v){return[pct(v[0]),Math.round(v[1]*100)+' a '+pct(v[2])]}));lt('Média das máximas, de 2006–25 para 2031–50',PJ.aq.map(function(v){return[sg(v[0])+' °C',d1(v[1])+' a '+d1(v[2])]}))}

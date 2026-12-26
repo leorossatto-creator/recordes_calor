@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recordes de calor nos municípios do Brasil</title>
+<meta name="claude:search" content="Painel interativo dos recordes de temperatura nos municípios brasileiros de 1970 a 2025, com projeção até 2050. Mapa, ficha por cidade, calendário de meses e anos com as máximas médias e as máximas absolutas, gráfico de recordes por ano comparado a um clima estável e ranking.">
+<meta name="description" content="Em 64% dos municípios, o dia mais quente desde 1970 veio nos últimos dez anos. Veja os recordes, o aquecimento mês a mês e a projeção até 2050 na sua cidade.">
+<link rel="canonical" href="https://leorossatto-creator.github.io/recordes_calor/">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:url" content="https://leorossatto-creator.github.io/recordes_calor/"><meta property="og:title" content="Recordes de calor nos municípios do Brasil, 1970 a 2050"><meta property="og:description" content="Em 64% dos municípios, o dia mais quente desde 1970 veio nos últimos dez anos. Veja os recordes, o aquecimento mês a mês e a projeção até 2050 na sua cidade."><meta property="og:image" content="https://leorossatto-creator.github.io/recordes_calor/capa.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<style>
+/*FONTES*/
+:root{color-scheme:light;--ink:#17202c;--ink2:#54606e;--line:#d8dee5;--tint:#f3f5f8;--bg:#fff;--q:#c0432f;--f:#1f86b0;--am:#c98500;--foco:#0b57d0}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.5 Barlow,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.w{max-width:1280px;margin:0 auto;padding:0 28px}
+h1,h2,h3{font-weight:600;line-height:1.15;margin:0;text-wrap:balance}
+h2{font-size:28px;margin-bottom:10px}h3{font-size:17px}
+p{margin:0 0 12px;max-width:72ch}
+.num{font-family:"Barlow Condensed",Barlow,sans-serif;font-variant-numeric:tabular-nums}
+.cinza{color:var(--ink2)}
+.aut{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 28px;padding:11px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--ink2)}
+.aut b{color:var(--ink);font-weight:600}.aut div{display:flex;flex-wrap:wrap;gap:2px 18px}
+a{color:var(--foco);text-underline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+button:focus-visible,input:focus-visible,select:focus-visible,tr:focus-visible,a:focus-visible,.rol:focus-visible{outline:3px solid var(--foco);outline-offset:2px}
+.tip{position:absolute;pointer-events:none;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 6px 20px rgba(23,32,44,.16);padding:8px 11px;font-size:14px;line-height:1.4;z-index:15;display:none;max-width:290px}
+.tip b{font-family:"Barlow Condensed",sans-serif;font-size:18px;font-weight:600}.tip em{font-style:normal;color:var(--ink2)}.tip div{white-space:nowrap}
+.chart{position:relative}.chart svg{display:block;width:100%;overflow:visible}
+.chart text{font:400 13px Barlow,sans-serif;fill:var(--ink2)}
+.legs{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;margin:4px 0 10px;align-items:center}
+.legs i{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:7px}.legs i.l{height:3px;width:20px;vertical-align:4px}
+.seg{display:inline-flex;border:1px solid #9aa5b1;border-radius:6px;overflow:hidden}
+.seg button{min-height:40px;padding:4px 13px;border:0;border-left:1px solid var(--line);background:#fff;font:inherit;font-size:15px;line-height:1.15;color:var(--ink);cursor:pointer}
+.seg button:first-child{border-left:0}.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.lin{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin:0 0 14px}
+select{height:40px;border:1px solid #9aa5b1;border-radius:6px;font:inherit;padding:0 10px;background:#fff;color:var(--ink);max-width:100%}
+section{padding:36px 0 8px}
+.lk{border:0;background:none;padding:0;font:inherit;color:var(--foco);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:52px;align-items:center;padding:38px 0 34px}
+.hero h1{font-size:50px;line-height:1.04;letter-spacing:-.015em}
+.le{font-size:19px;line-height:1.45;margin:18px 0 0;max-width:34em}
+figure{margin:0}figcaption{font-size:14px;color:var(--ink2);line-height:1.4;margin-top:8px}
+.onde{margin-top:26px;max-width:440px}.onde label{display:block;font-size:20px;font-weight:600;margin-bottom:8px}
+.busca{position:relative}
+input[type=search]{width:100%;height:40px;padding:0 12px;border:1px solid #9aa5b1;border-radius:6px;font:inherit;color:var(--ink);background:#fff}
+.onde input{height:54px;font-size:19px;padding:0 16px;border:2px solid var(--ink);border-radius:8px}
+.lista{position:absolute;left:0;right:0;top:100%;margin:4px 0 0;padding:4px;list-style:none;background:#fff;border:1px solid var(--line);border-radius:6px;box-shadow:0 8px 24px rgba(23,32,44,.14);max-height:300px;overflow:auto;z-index:30}
+.lista li{padding:9px 10px;border-radius:4px;cursor:pointer}.lista li[aria-selected=true],.lista li:hover{background:var(--tint)}
+@media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr);gap:26px;padding:26px 0}.hero h1{font-size:40px}}
+@media (max-width:560px){.w{padding:0 16px}.hero h1{font-size:33px}.le{font-size:18px}.onde{max-width:none}h2{font-size:24px}.seg{display:flex;width:100%}.seg button{flex:1;padding:4px 6px;font-size:14px}}
+</style>
+<header class="w">
+<div class="aut"><div><b>Leonardo Rossatto Queiroz</b><span>Doutor em Ciência do Sistema Terrestre (INPE)</span><a href="https://orcid.org/0000-0003-4639-8344" rel="author">ORCID 0000-0003-4639-8344</a></div><div><span>Versão 0.1, preliminar</span><span>26 de dezembro de 2026</span><a href="https://github.com/leorossatto-creator/recordes_calor">Dados e código</a><a href="https://creativecommons.org/licenses/by/4.0/deed.pt-br" rel="license">Licença CC BY 4.0</a></div></div>
+<div class="hero"><div>
+<h1>Em 64% dos municípios, o dia mais quente desde 1970 veio nos últimos dez anos</h1>
+<p class="le">Num clima estável, todos os anos teriam a mesma chance de guardar o recorde, e a última década ficaria com 18% deles. Só 2020 guarda o de 1.143 municípios.</p>
+<p class="le">Os recordes de cada mês seguem o mesmo caminho. Em 2016–2025, os municípios bateram 3,7 vezes o número de recordes de calor que um clima estável daria.</p>
+<div class="onde"><label for="hq">E onde você mora?</label><div class="busca"><input id="hq" type="search" placeholder="Digite o nome da cidade" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="hl"><ul id="hl" class="lista" role="listbox" hidden></ul></div></div></div>
+<figure><div class="chart" id="g0"></div><figcaption>Municípios pelo ano da maior temperatura máxima diária entre 1970 e 2025. A linha marca o que cada ano teria num clima estável: 99 municípios.</figcaption></figure></div>
+</header>
+<main>
+<style>.fundo{background:var(--tint);padding-bottom:30px}</style>
+<section class="fundo"><div class="w">
+<h2 id="t1"></h2>
+<p id="x1"></p>
+<div class="lin"><div class="seg" id="tipo" role="group" aria-label="Tipo de recorde"><button data-v="h">Máxima e mínima do mês</button><button data-v="m">Média das máximas do mês</button><button data-v="a">Dia mais quente e mais frio</button></div><select id="uf1" aria-label="Lugar"></select></div>
+<div class="legs" id="l1"></div>
+<div class="chart" id="g1"></div>
+</div></section>
+
+<style>
+.palco{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(340px,1fr);gap:36px}
+.mapa{position:relative}#cv{display:block;width:100%;cursor:pointer}
+.mapcap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:center;min-height:42px;margin-bottom:6px}
+.bt{height:40px;padding:0 16px;border:1px solid var(--ink);border-radius:6px;background:#fff;color:var(--ink);font:500 15px Barlow,sans-serif;cursor:pointer}.bt:hover{background:var(--ink);color:#fff}
+.leg{display:flex;margin:10px 0 0;max-width:700px}.leg div{flex:1;font-size:13px;color:var(--ink2);line-height:1.2}.leg i{display:block;height:12px;margin-bottom:4px;border-right:2px solid #fff}
+.ficha h2{font-size:32px;margin:0}.rg{color:var(--ink2);margin:2px 0 0}
+.big{display:flex;align-items:baseline;gap:12px;margin:14px 0 4px}.big b{font-size:66px;line-height:.9;font-weight:600;white-space:nowrap}.big span{color:var(--ink2);line-height:1.3}
+.obs{display:flex;gap:26px;margin:14px 0 6px;font-size:15px;color:var(--ink2);line-height:1.25}.obs>div{flex:1}.obs b{display:block;font-size:30px;font-weight:600;color:var(--ink);line-height:1.1}
+table{border-collapse:collapse;width:100%}
+.mm{font-size:15px;margin-top:12px}.mm th{font-weight:500;text-align:right;color:var(--ink2);padding:5px 0 5px 8px;border-bottom:1px solid var(--line);line-height:1.2;vertical-align:bottom}
+.mm td{text-align:right;padding:3px 0 3px 8px;border-bottom:1px solid #eaeef2;font-size:17px}.mm th:first-child,.mm td:first-child{text-align:left;padding-left:0;font-size:15px}
+.mm small{color:var(--ink2);font-size:14px}
+@media (max-width:980px){.palco{grid-template-columns:minmax(0,1fr);gap:22px}}
+@media (max-width:560px){.big b{font-size:54px}#seg{display:grid;grid-template-columns:1fr 1fr}}
+.cal{overflow-x:auto}.cal>div{min-width:680px}
+</style>
+<section><div class="w">
+<h2>O mapa dos recordes e do aquecimento</h2>
+<div class="lin"><div class="busca" style="flex:0 1 240px"><input id="q" type="search" placeholder="Buscar município" aria-label="Buscar município" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="ls"><ul id="ls" class="lista" role="listbox" hidden></ul></div>
+<select id="uf" aria-label="Estado"></select>
+<div class="seg" id="seg" role="group" aria-label="O que o mapa mostra"><button data-v="r">Recordes em 2016–25</button><button data-v="q">Ano do dia mais quente</button><button data-v="d">Média das máximas</button><button data-v="x">Máxima do mês</button><button data-v="p" id="bp" hidden>Até 2050</button></div>
+<select id="mes" aria-label="Mês"></select>
+<select id="cen" aria-label="Cenário" hidden><option value="0">Cenário leve (SSP1-2.6)</option><option value="1" selected>Cenário médio (SSP2-4.5)</option><option value="2">Cenário grave (SSP5-8.5)</option></select></div>
+<div class="palco">
+<div class="mapa"><div class="mapcap"><h3 id="mt"></h3><button class="bt" id="vb" hidden>Voltar ao Brasil</button></div>
+<canvas id="cv" role="img" aria-label="Mapa dos municípios do Brasil"></canvas><div class="leg" id="leg"></div><div class="tip" id="mtip"></div></div>
+<div class="ficha" aria-live="polite"><h2 id="fn"></h2><p class="rg" id="fr"></p><p id="fc" class="cinza" hidden></p>
+<div class="big"><b class="num" id="fb"></b><span id="fs"></span></div><div class="obs" id="fo"></div>
+<table class="mm"><thead id="fh"></thead><tbody id="ft"></tbody></table></div>
+</div></div></section>
+
+<section><div class="w">
+<h2 id="t2"></h2><p id="x2"></p>
+<div class="lin"><div class="seg" id="cq" role="group" aria-label="Medida do calendário"><button data-v="m">Média das máximas do mês</button><button data-v="x">Máxima absoluta do mês</button></div></div>
+<div class="cal"><div class="chart" id="g2"></div></div>
+<div class="leg" id="leg2"></div>
+</div></section>
+
+<section class="fundo" style="margin-top:36px"><div class="w">
+<h2>Setembro esquentou o dobro da média do ano</h2>
+<div class="duo"><div><div class="lin"><select id="rg" aria-label="Região"><option value="BR">Brasil</option><option value="R_N">Norte</option><option value="R_NE">Nordeste</option><option value="R_CO">Centro-Oeste</option><option value="R_SE">Sudeste</option><option value="R_S">Sul</option></select></div>
+<div class="legs"><span><i style="background:var(--am)"></i>Média das máximas</span><span><i style="background:var(--q)"></i>Máxima absoluta do mês</span></div><div class="chart" id="g3"></div>
+<p class="cinza" style="font-size:14px;margin-top:8px">Mudança em °C de 1970–89 para 2006–25, média simples dos municípios.</p></div>
+<div><p>A média das máximas subiu 0,8 °C no país entre 1970–89 e 2006–25. Setembro subiu 1,7 °C e outubro, 1,4 °C. É o fim da estação seca em boa parte do território, quando o solo tem menos água para evaporar.</p>
+<p>No Sudeste, setembro subiu 2,7 °C, e no Centro-Oeste, 2,6 °C. No Nordeste, os que mais esquentaram são fevereiro, março, abril e dezembro, com 0,9 °C.</p>
+<p>A máxima absoluta do mês, o dia mais quente de cada mês, subiu 0,9 °C. No Nordeste, no Sudeste e no Sul ela subiu mais do que a média.</p>
+<p>Nas 108 estações do INMET com série longa, o aquecimento medido é maior: 1,2 °C, contra 0,8 °C do painel nos mesmos dias e lugares. Os valores em °C do painel são, por isso, uma leitura conservadora.</p></div></div>
+</div></section>
+<style>.duo{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:44px;align-items:start}@media (max-width:980px){.duo{grid-template-columns:minmax(0,1fr);gap:22px}}</style>
+
+<section id="sproj" hidden><div class="w"><!--PROJ--></div></section>
+
+<style>
+.rol{overflow:auto;max-height:520px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rk{font-size:15px;min-width:680px}.rk th{position:sticky;top:0;background:#fff;text-align:right;font-weight:500;color:var(--ink2);padding:9px 10px;border-bottom:1px solid var(--line);z-index:2;line-height:1.2}
+.rk td{text-align:right;padding:6px 10px;border-bottom:1px solid #eaeef2}.rk td.num{font-size:18px}.rk .l{text-align:left}.rk tbody tr{cursor:pointer}.rk tbody tr:hover{background:var(--tint)}
+.met h3{margin:20px 0 6px}.met p{max-width:80ch}
+</style>
+<section><div class="w"><h2 id="rh">Ranking dos municípios</h2>
+<div class="lin"><label for="ord">Ordenar por</label><select id="ord"><option value="r">mais recordes mensais em 2016–25</option><option value="v">dia mais quente, em °C</option><option value="d">maior alta da média das máximas</option><option value="x">maior alta da máxima do mês</option><option value="i">menos recordes mensais em 2016–25</option></select><label class="nb"><input type="checkbox" id="g100" style="width:18px;height:18px;vertical-align:-3px"> só cidades com 100 mil moradores ou mais</label></div>
+<div class="rol" tabindex="0" aria-label="Ranking dos municípios"><table class="rk"><thead><tr><th>Posição</th><th class="l">Município</th><th>Recordes mensais em 2016–25</th><th>Dia mais quente</th><th>Data</th><th>Média das máximas, mudança</th><th>Máxima do mês, mudança</th></tr></thead><tbody id="rb"></tbody></table></div>
+</div></section>
+
+<section class="met"><div class="w"><h2>Como ler e de onde vem</h2>
+<h3>O que conta como recorde</h3><p>Um recorde mensal de calor acontece quando a maior máxima diária de um mês supera a de todos os anos anteriores, desde 1970, no mesmo mês e município. São 12 chances por ano. O recorde da média compara a média das máximas do mês. O absoluto compara o dia mais quente do ano inteiro. No frio, valem a menor mínima do mês e a do ano.</p>
+<h3>O que um clima estável daria</h3><p>Sem tendência, o ano de número n numa série tem uma chance em n de superar todos os anteriores. Por isso o número de recordes cai sozinho com o tempo, e a contagem bruta engana. O painel compara cada ano com essa conta. Para saber o que caberia no acaso, os 56 anos foram embaralhados 2.000 vezes, com o país inteiro junto em cada sorteio, para preservar o fato de que municípios vizinhos batem recordes no mesmo dia. Um ano isolado varia muito. Na soma de 2016–2025, 95% dos sorteios ficam entre 0,4 e 2,0 vezes o esperado, e nenhum chega a 3,7.</p>
+<h3>Conferência</h3><p>Em 108 estações do INMET com 40 anos ou mais de dados, houve 1.035 recordes mensais de calor em 2015–2024, com 264 esperados: 3,9 vezes. O painel dá 3,7 nos mesmos lugares e dias. No BR-DWGD, outra base, a razão de 2014–2023 é 3,8, com 3,6 no painel. Com a contagem começando em 1980 em vez de 1970, a razão de 2016–2025 é 3,2.</p>
+<p>O frio é menos seguro. Nas estações, os recordes mensais de frio de 2015–2024 ficaram em 0,76 do esperado, e no painel, em 0,47. A queda aparece nas duas fontes e é menor nas estações.</p>
+<p>No mundo, uma revisão de 2025 na Nature Reviews Earth &amp; Environment (Fischer e outros) encontrou recordes absolutos de calor em terra mais de quatro vezes acima do esperado em 2016–2024. Aqui a razão é 4,4 em 2016–2025.</p>
+<h3>Dados</h3><p>Máximas e mínimas diárias do ERA5-Land por município (Zenodo <a href="https://doi.org/10.5281/zenodo.10036211">10036211</a>, <a href="https://doi.org/10.5281/zenodo.10947952">10947952</a>, <a href="https://doi.org/10.5281/zenodo.15748125">15748125</a> e <a href="https://doi.org/10.5281/zenodo.18257037">18257037</a>). As máximas foram ajustadas por quantis ao nível do BR-DWGD (<a href="https://doi.org/10.5281/zenodo.13906834">13906834</a>), o mesmo procedimento do <a href="https://leorossatto-creator.github.io/noites_quentes/brasil.html">painel das noites quentes</a>. São médias da área do município, em geral abaixo do que uma estação marca no pior ponto: a mediana da diferença no recorde absoluto é 0,9 °C. Estações: INMET, Zenodo <a href="https://doi.org/10.5281/zenodo.17634937">17634937</a>. População: Censo 2022.</p>
+<h3>Escolhas e limites</h3><p>A série começa em 1970 porque o ERA5-Land dos anos 1960 é quente demais: em 1961, fica 1,4 °C acima das estações do INMET em relação à diferença habitual, o que esconderia recordes posteriores. O último dia de cada mês de 2024 e 2025 ficou fora, porque nesses 24 dias os arquivos têm uma só hora de dados. O ano de 2026 entra quando a base municipal dele for publicada.</p>
+<p>Seis municípios criados depois da malha da base usam os valores do município de origem. Madre de Deus e Bombinhas usam os do vizinho mais próximo. Fernando de Noronha fica fora da grade.</p><!--LIMPROJ-->
+</div></section>
+</main><footer class="w cinza" style="padding-top:20px;padding-bottom:44px;font-size:14px">Leonardo Rossatto Queiroz, 2026. Versão preliminar para discussão.</footer>
+<script id="dados" type="application/json">/*DADOS*/</script>
+<script>
+/*CODIGO*/
+</script>
+</body></html>

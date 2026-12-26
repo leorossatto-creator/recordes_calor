@@ -1,0 +1,397 @@
+﻿lugar;mes;mudanca_media_maximas_C;mudanca_maxima_do_mes_C
+Brasil;1;0,58;0,72
+Brasil;2;0,55;0,72
+Brasil;3;0,62;0,57
+Brasil;4;0,84;0,85
+Brasil;5;0,40;0,67
+Brasil;6;0,61;0,56
+Brasil;7;0,75;0,75
+Brasil;8;0,74;0,91
+Brasil;9;1,73;1,77
+Brasil;10;1,35;1,58
+Brasil;11;0,74;0,96
+Brasil;12;1,00;1,00
+Norte;1;0,78;0,79
+Norte;2;0,64;0,72
+Norte;3;0,58;0,56
+Norte;4;0,68;0,58
+Norte;5;0,70;0,65
+Norte;6;0,84;0,70
+Norte;7;1,01;0,97
+Norte;8;1,24;1,14
+Norte;9;1,79;1,59
+Norte;10;1,67;1,83
+Norte;11;0,89;1,10
+Norte;12;0,92;0,90
+Nordeste;1;0,70;0,71
+Nordeste;2;0,88;0,94
+Nordeste;3;0,95;0,79
+Nordeste;4;0,87;1,03
+Nordeste;5;0,53;0,74
+Nordeste;6;0,24;0,30
+Nordeste;7;0,27;0,32
+Nordeste;8;0,24;0,41
+Nordeste;9;0,55;0,69
+Nordeste;10;0,75;0,97
+Nordeste;11;0,49;0,66
+Nordeste;12;0,86;0,72
+Centro-Oeste;1;0,60;0,93
+Centro-Oeste;2;0,34;0,54
+Centro-Oeste;3;0,64;0,51
+Centro-Oeste;4;0,95;0,67
+Centro-Oeste;5;0,82;0,75
+Centro-Oeste;6;1,09;0,73
+Centro-Oeste;7;1,26;0,98
+Centro-Oeste;8;1,17;1,06
+Centro-Oeste;9;2,58;2,23
+Centro-Oeste;10;2,27;2,65
+Centro-Oeste;11;1,07;1,26
+Centro-Oeste;12;1,06;1,15
+Sudeste;1;0,59;0,88
+Sudeste;2;0,39;0,68
+Sudeste;3;0,49;0,48
+Sudeste;4;0,82;0,86
+Sudeste;5;0,33;0,60
+Sudeste;6;0,83;0,88
+Sudeste;7;1,27;1,26
+Sudeste;8;0,81;0,85
+Sudeste;9;2,65;2,57
+Sudeste;10;1,90;2,28
+Sudeste;11;0,88;1,25
+Sudeste;12;1,21;1,23
+Sul;1;0,32;0,41
+Sul;2;0,34;0,50
+Sul;3;0,33;0,41
+Sul;4;0,83;0,74
+Sul;5;0,03;0,63
+Sul;6;0,58;0,40
+Sul;7;0,45;0,54
+Sul;8;1,06;1,59
+Sul;9;1,87;2,15
+Sul;10;0,98;0,98
+Sul;11;0,74;0,82
+Sul;12;0,94;1,09
+Rondônia;1;0,12;0,69
+Rondônia;2;-0,00;0,48
+Rondônia;3;0,33;0,53
+Rondônia;4;0,76;0,60
+Rondônia;5;1,17;0,84
+Rondônia;6;1,46;0,90
+Rondônia;7;1,67;1,59
+Rondônia;8;1,97;1,77
+Rondônia;9;2,06;2,01
+Rondônia;10;1,11;1,62
+Rondônia;11;0,34;0,77
+Rondônia;12;0,25;0,74
+Acre;1;0,31;0,73
+Acre;2;0,49;0,49
+Acre;3;0,46;0,34
+Acre;4;0,84;0,59
+Acre;5;0,88;0,89
+Acre;6;1,47;1,00
+Acre;7;1,88;1,56
+Acre;8;2,16;2,12
+Acre;9;2,12;1,99
+Acre;10;1,06;1,36
+Acre;11;0,65;1,27
+Acre;12;0,32;0,58
+Amazonas;1;0,53;0,58
+Amazonas;2;0,42;0,57
+Amazonas;3;0,24;0,35
+Amazonas;4;0,53;0,56
+Amazonas;5;0,81;0,62
+Amazonas;6;1,16;0,90
+Amazonas;7;1,57;1,21
+Amazonas;8;1,85;1,66
+Amazonas;9;2,05;1,84
+Amazonas;10;1,22;1,41
+Amazonas;11;0,93;1,11
+Amazonas;12;0,68;0,89
+Roraima;1;0,56;0,71
+Roraima;2;0,23;0,39
+Roraima;3;0,40;0,57
+Roraima;4;0,29;0,57
+Roraima;5;0,15;0,16
+Roraima;6;0,55;0,69
+Roraima;7;0,54;0,52
+Roraima;8;0,72;0,78
+Roraima;9;1,27;1,03
+Roraima;10;1,34;1,38
+Roraima;11;1,27;1,42
+Roraima;12;0,80;0,94
+Pará;1;0,95;0,76
+Pará;2;0,77;0,84
+Pará;3;0,47;0,53
+Pará;4;0,48;0,51
+Pará;5;0,57;0,67
+Pará;6;0,67;0,65
+Pará;7;0,85;0,91
+Pará;8;1,05;1,13
+Pará;9;1,40;1,42
+Pará;10;1,12;1,36
+Pará;11;0,68;0,87
+Pará;12;0,95;0,67
+Amapá;1;0,83;0,76
+Amapá;2;0,41;0,57
+Amapá;3;0,25;0,41
+Amapá;4;0,22;0,43
+Amapá;5;0,52;0,72
+Amapá;6;0,71;0,63
+Amapá;7;0,70;0,46
+Amapá;8;0,57;0,54
+Amapá;9;0,74;0,90
+Amapá;10;0,73;0,92
+Amapá;11;0,76;0,95
+Amapá;12;0,93;0,87
+Tocantins;1;1,07;0,96
+Tocantins;2;0,95;0,84
+Tocantins;3;1,01;0,73
+Tocantins;4;0,99;0,68
+Tocantins;5;0,67;0,59
+Tocantins;6;0,57;0,55
+Tocantins;7;0,62;0,71
+Tocantins;8;0,87;0,64
+Tocantins;9;2,09;1,58
+Tocantins;10;2,90;2,80
+Tocantins;11;1,31;1,40
+Tocantins;12;1,36;1,25
+Maranhão;1;1,10;1,03
+Maranhão;2;1,05;1,07
+Maranhão;3;0,82;0,70
+Maranhão;4;0,72;0,70
+Maranhão;5;0,61;0,65
+Maranhão;6;0,57;0,60
+Maranhão;7;0,65;0,61
+Maranhão;8;0,78;0,73
+Maranhão;9;1,25;1,22
+Maranhão;10;1,46;1,45
+Maranhão;11;0,83;1,00
+Maranhão;12;1,29;1,04
+Piauí;1;1,43;1,63
+Piauí;2;1,31;1,52
+Piauí;3;1,22;1,14
+Piauí;4;1,07;1,12
+Piauí;5;0,98;1,18
+Piauí;6;0,70;0,85
+Piauí;7;0,76;0,92
+Piauí;8;0,72;1,06
+Piauí;9;1,07;1,34
+Piauí;10;1,54;1,54
+Piauí;11;1,06;1,16
+Piauí;12;1,62;1,29
+Ceará;1;0,83;0,92
+Ceará;2;1,00;1,09
+Ceará;3;1,03;0,96
+Ceará;4;0,68;0,67
+Ceará;5;0,76;0,96
+Ceará;6;0,56;0,78
+Ceará;7;0,65;0,83
+Ceará;8;0,62;0,84
+Ceará;9;0,85;0,89
+Ceará;10;0,88;1,09
+Ceará;11;0,50;0,78
+Ceará;12;0,89;0,71
+Rio Grande do Norte;1;0,35;0,52
+Rio Grande do Norte;2;0,74;0,61
+Rio Grande do Norte;3;0,95;0,78
+Rio Grande do Norte;4;0,71;0,74
+Rio Grande do Norte;5;0,53;0,71
+Rio Grande do Norte;6;0,00;0,22
+Rio Grande do Norte;7;-0,17;0,09
+Rio Grande do Norte;8;0,09;0,29
+Rio Grande do Norte;9;0,30;0,55
+Rio Grande do Norte;10;0,43;0,50
+Rio Grande do Norte;11;0,36;0,40
+Rio Grande do Norte;12;0,53;0,55
+Paraíba;1;0,18;0,23
+Paraíba;2;0,68;0,51
+Paraíba;3;0,85;0,55
+Paraíba;4;0,78;0,79
+Paraíba;5;0,47;0,63
+Paraíba;6;-0,12;0,02
+Paraíba;7;-0,19;-0,06
+Paraíba;8;-0,07;0,26
+Paraíba;9;0,17;0,43
+Paraíba;10;0,37;0,48
+Paraíba;11;0,31;0,34
+Paraíba;12;0,41;0,36
+Pernambuco;1;0,25;0,21
+Pernambuco;2;0,69;0,68
+Pernambuco;3;0,93;0,53
+Pernambuco;4;0,91;1,04
+Pernambuco;5;0,45;0,72
+Pernambuco;6;-0,04;0,05
+Pernambuco;7;-0,06;-0,11
+Pernambuco;8;-0,10;0,16
+Pernambuco;9;0,08;0,23
+Pernambuco;10;0,21;0,54
+Pernambuco;11;0,27;0,47
+Pernambuco;12;0,47;0,41
+Alagoas;1;0,03;-0,04
+Alagoas;2;0,59;0,63
+Alagoas;3;0,73;0,39
+Alagoas;4;0,89;1,06
+Alagoas;5;0,34;0,69
+Alagoas;6;-0,03;-0,24
+Alagoas;7;-0,04;-0,29
+Alagoas;8;-0,16;-0,05
+Alagoas;9;-0,11;-0,33
+Alagoas;10;-0,21;0,12
+Alagoas;11;-0,04;0,20
+Alagoas;12;0,28;0,29
+Sergipe;1;0,21;0,10
+Sergipe;2;0,66;0,92
+Sergipe;3;0,76;0,52
+Sergipe;4;0,98;1,50
+Sergipe;5;0,30;0,64
+Sergipe;6;-0,02;-0,31
+Sergipe;7;0,03;-0,24
+Sergipe;8;-0,09;-0,06
+Sergipe;9;-0,05;-0,35
+Sergipe;10;-0,23;0,09
+Sergipe;11;-0,13;-0,17
+Sergipe;12;0,44;0,32
+Bahia;1;0,89;0,83
+Bahia;2;0,87;1,07
+Bahia;3;0,97;0,96
+Bahia;4;0,97;1,44
+Bahia;5;0,31;0,58
+Bahia;6;0,20;0,16
+Bahia;7;0,33;0,34
+Bahia;8;0,05;0,16
+Bahia;9;0,54;0,81
+Bahia;10;0,89;1,38
+Bahia;11;0,50;0,78
+Bahia;12;0,98;0,84
+Minas Gerais;1;0,67;0,86
+Minas Gerais;2;0,46;0,67
+Minas Gerais;3;0,47;0,54
+Minas Gerais;4;0,77;0,80
+Minas Gerais;5;0,26;0,47
+Minas Gerais;6;0,71;0,89
+Minas Gerais;7;1,23;1,24
+Minas Gerais;8;0,76;0,78
+Minas Gerais;9;2,46;2,50
+Minas Gerais;10;2,07;2,43
+Minas Gerais;11;0,90;1,42
+Minas Gerais;12;1,06;0,96
+Espírito Santo;1;0,81;0,63
+Espírito Santo;2;0,71;0,92
+Espírito Santo;3;0,72;0,87
+Espírito Santo;4;0,82;0,85
+Espírito Santo;5;0,26;0,56
+Espírito Santo;6;0,56;1,16
+Espírito Santo;7;0,98;0,96
+Espírito Santo;8;0,55;0,93
+Espírito Santo;9;1,99;2,11
+Espírito Santo;10;1,68;2,11
+Espírito Santo;11;0,83;1,11
+Espírito Santo;12;0,90;0,68
+Rio de Janeiro;1;0,58;0,77
+Rio de Janeiro;2;0,48;0,64
+Rio de Janeiro;3;0,44;0,82
+Rio de Janeiro;4;0,55;0,55
+Rio de Janeiro;5;-0,04;0,38
+Rio de Janeiro;6;0,53;1,02
+Rio de Janeiro;7;0,84;1,40
+Rio de Janeiro;8;0,53;0,68
+Rio de Janeiro;9;2,33;2,78
+Rio de Janeiro;10;1,60;1,80
+Rio de Janeiro;11;0,40;1,07
+Rio de Janeiro;12;0,91;1,09
+São Paulo;1;0,46;0,96
+São Paulo;2;0,24;0,67
+São Paulo;3;0,49;0,31
+São Paulo;4;0,93;0,98
+São Paulo;5;0,48;0,80
+São Paulo;6;1,07;0,82
+São Paulo;7;1,43;1,30
+São Paulo;8;0,95;0,95
+São Paulo;9;3,04;2,68
+São Paulo;10;1,76;2,17
+São Paulo;11;0,92;1,07
+São Paulo;12;1,47;1,68
+Paraná;1;0,26;0,55
+Paraná;2;0,22;0,57
+Paraná;3;0,44;0,37
+Paraná;4;0,99;0,81
+Paraná;5;0,31;0,81
+Paraná;6;0,80;0,43
+Paraná;7;0,94;0,96
+Paraná;8;1,06;1,42
+Paraná;9;2,70;2,73
+Paraná;10;1,49;1,48
+Paraná;11;0,78;0,99
+Paraná;12;1,28;1,37
+Santa Catarina;1;0,21;0,09
+Santa Catarina;2;0,14;0,28
+Santa Catarina;3;0,29;0,22
+Santa Catarina;4;0,72;0,45
+Santa Catarina;5;-0,05;0,58
+Santa Catarina;6;0,43;0,22
+Santa Catarina;7;0,33;0,25
+Santa Catarina;8;0,90;1,52
+Santa Catarina;9;1,66;2,28
+Santa Catarina;10;0,84;1,01
+Santa Catarina;11;0,52;0,71
+Santa Catarina;12;0,74;1,01
+Rio Grande do Sul;1;0,43;0,49
+Rio Grande do Sul;2;0,56;0,58
+Rio Grande do Sul;3;0,27;0,56
+Rio Grande do Sul;4;0,77;0,85
+Rio Grande do Sul;5;-0,14;0,51
+Rio Grande do Sul;6;0,50;0,49
+Rio Grande do Sul;7;0,12;0,38
+Rio Grande do Sul;8;1,16;1,77
+Rio Grande do Sul;9;1,32;1,61
+Rio Grande do Sul;10;0,66;0,57
+Rio Grande do Sul;11;0,83;0,76
+Rio Grande do Sul;12;0,78;0,92
+Mato Grosso do Sul;1;0,61;1,00
+Mato Grosso do Sul;2;0,49;0,66
+Mato Grosso do Sul;3;0,78;0,63
+Mato Grosso do Sul;4;1,25;0,83
+Mato Grosso do Sul;5;0,56;0,84
+Mato Grosso do Sul;6;1,25;0,69
+Mato Grosso do Sul;7;1,34;1,16
+Mato Grosso do Sul;8;1,48;1,46
+Mato Grosso do Sul;9;3,34;2,62
+Mato Grosso do Sul;10;2,09;2,40
+Mato Grosso do Sul;11;1,24;1,14
+Mato Grosso do Sul;12;1,51;1,50
+Mato Grosso;1;0,50;0,83
+Mato Grosso;2;0,27;0,54
+Mato Grosso;3;0,63;0,52
+Mato Grosso;4;0,98;0,67
+Mato Grosso;5;1,11;0,85
+Mato Grosso;6;1,29;0,75
+Mato Grosso;7;1,29;0,93
+Mato Grosso;8;1,53;1,19
+Mato Grosso;9;2,67;2,16
+Mato Grosso;10;1,98;2,44
+Mato Grosso;11;0,85;1,04
+Mato Grosso;12;0,72;0,94
+Goiás;1;0,66;0,96
+Goiás;2;0,32;0,50
+Goiás;3;0,60;0,46
+Goiás;4;0,83;0,62
+Goiás;5;0,74;0,66
+Goiás;6;0,93;0,74
+Goiás;7;1,22;0,96
+Goiás;8;0,87;0,86
+Goiás;9;2,28;2,14
+Goiás;10;2,49;2,86
+Goiás;11;1,15;1,43
+Goiás;12;1,10;1,15
+Distrito Federal;1;0,82;1,22
+Distrito Federal;2;0,47;0,61
+Distrito Federal;3;0,56;0,57
+Distrito Federal;4;0,80;0,75
+Distrito Federal;5;0,67;0,43
+Distrito Federal;6;0,77;0,78
+Distrito Federal;7;1,10;1,05
+Distrito Federal;8;0,62;0,79
+Distrito Federal;9;1,83;1,75
+Distrito Federal;10;2,43;2,75
+Distrito Federal;11;0,93;1,50
+Distrito Federal;12;1,00;1,05
