@@ -6,7 +6,7 @@ Quantos recordes de temperatura cada município brasileiro bateu desde 1970, qua
 
 Autor: Leonardo Rossatto Queiroz, doutor em Ciência do Sistema Terrestre (INPE), ORCID [0000-0003-4639-8344](https://orcid.org/0000-0003-4639-8344).
 
-Versão 0.2, preliminar, de 26 de dezembro de 2026.
+Versão 0.3, preliminar, de 26 de dezembro de 2026.
 
 ## Resultados principais
 
@@ -20,7 +20,9 @@ A média das máximas subiu 0,8 °C entre 1970–89 e 2006–25. Setembro subiu 
 
 Para 2016–2025, a mediana dos modelos era de 2,0 vezes o esperado no cenário médio, e uma das 36 simulações empata com o observado. Para 2041–2050, eles projetam 3,2 vezes no cenário leve, 3,3 no médio e 4,4 no grave. Em contagem, são de 5,0 a 6,9 recordes por município em dez anos, contra 8,7 em 2016–2025, porque cada recorde fica mais difícil de bater.
 
-**Leia os valores de cada município como estimativas.** O painel acerta quando os recordes acontecem e erra bastante onde.
+Setembro é o mês com mais recordes de calor em 2016–2025, 6,3 vezes o esperado. Sem 2020, o ano com mais recordes, são 5,5.
+
+**Leia os valores de cada município como estimativas para a área dele.** O painel acompanha bem quando os recordes acontecem no conjunto das estações. A concordância sobre onde eles acontecem é baixa.
 
 ## O que há aqui
 
@@ -49,17 +51,26 @@ Os números estão em [`dados/testes_de_robustez.csv`](dados/testes_de_robustez.
 |---|---|
 | Outras bases | Os 64% são 64,0% sem o ajuste por quantis. No BR-DWGD, até 2023, são 80%, contra 72% no painel. Nas 108 estações, até 2024, são 72%, contra 74% |
 | Último dia do mês fora de toda a série | 63,7% |
-| Sorteio em blocos de cinco anos | 12 de 2.000 chegam a 3,7 vezes |
+| Sorteio em blocos de cinco anos | 12 de 2.000 chegam a 3,7 vezes (p = 0,006) |
 | Peso pela população e pela área | 71% e 72%. A razão mensal é 3,7 pela população e 4,8 pela área |
-| Quando: painel e estações | Correlação de 0,96 ano a ano e de 0,93 mês a mês |
-| Onde: painel e estações | Correlação de 0,10 entre as 108 estações |
+| Sem a Amazônia Legal | 63%. A razão mensal é 3,6 por município, 3,5 pela população e 3,8 pela área |
+| Sem uma região de cada vez | Razão mensal de 3,4 (sem o Sudeste) a 4,2 (sem o Nordeste) |
+| Quando: painel e estações | Correlação de 0,96 de um ano para outro, de 0,93 entre os 12 meses do ano e de 0,92 nos 120 meses seguidos de 2015–2024 |
+| Em que escala | Correlação de um ano para outro de 0,56 numa cidade, 0,82 no estado, 0,92 na região e 0,96 no país |
+| Onde: painel e estações | Correlação de 0,10 entre as 108 cidades |
+| Onde: estações entre si | Correlação de 0,01 nos 65 pares a até 150 km (intervalo de 95%: −0,25 a 0,37) |
+| Aquecimento por lugar: painel e estações | Correlação de 0,45, e de 0,74 no terço de séries mais homogêneas |
+| Setembro contra o acaso | p = 0,006 em blocos de cinco anos, já corrigido por ser o maior dos 12 meses. Em maio, p = 0,09 |
 | Anos dos cinco El Niños mais fortes fora da série | 3,2 vezes |
 | Aquecimento dividido pela variabilidade | Explica de 14% a 17% da diferença entre municípios, contra 26% do aquecimento bruto |
-| Margem dos recordes mensais | Mediana de 0,43 °C em 2016–2025, contra 0,37 °C nos sorteios |
+| Margem dos recordes mensais | Mediana de 0,43 °C em 2016–2025. Em 2.000 sorteios, 0,37 °C, com 95% entre 0,27 e 0,47 (p = 0,11) |
+| Variabilidade da máxima do mês nas 108 cidades | 1,18 °C nas estações, 1,11 °C no painel, 1,42 °C na mediana dos modelos. O menor deles tem 1,28 °C |
+| Modelos com a variabilidade observada | A razão de 2016–2025 sobe de 2,0 para 2,4 a 2,5, conforme a curva de aquecimento usada |
 
 ## Limites
 
-- **Onde os recordes acontecem.** A contagem de cada município quase não acompanha a da estação. A maior diferença está no Amazonas: cinco estações dão 1,8 vez o esperado, e o painel, 7,2. O ano do dia mais quente coincide em 33% das 108 cidades. Por isso o painel não traz ranking.
+- **Onde os recordes acontecem.** A contagem de cada município quase não acompanha a da estação. A maior diferença está no Amazonas: cinco estações dão 1,8 vez o esperado, e o painel, 7,2. As estações vizinhas também não concordam entre si, e 81 das 108 séries têm sinal de quebra em relação às três mais próximas (teste SNHT, com limite de 8,5). Sem séries homogeneizadas, não dá para dizer quanto do desacordo é do painel. Por isso ele não traz ranking.
+- **Variabilidade dos modelos.** O resultado vale para o NEX-GDDP-CMIP6, que corrige e reduz a escala dos modelos. Os modelos originais não foram testados.
 - **Dias retirados.** Nos arquivos municipais do ERA5-Land de 2024 e 2025, o último dia de cada mês tem uma só hora de dados, com máxima e mínima iguais em todos os municípios. Esses 24 dias ficam fora.
 - **Início em 1970.** O ERA5-Land dos anos 1960 é quente demais em relação às estações, e 1961 fica 1,4 °C acima da diferença habitual. Incluir esses anos esconderia recordes posteriores.
 - **Aquecimento em °C.** Nas estações, a média das máximas subiu 1,2 °C, contra 0,8 °C no painel nos mesmos dias.
@@ -80,7 +91,7 @@ Os números estão em [`dados/testes_de_robustez.csv`](dados/testes_de_robustez.
 | `4_conferencia.py` | Base e estações | `dados/conferencia_estacoes.csv` |
 | `5_projecoes.py` | Modelos | Recordes projetados |
 | `6_painel.py` | Saídas anteriores e `painel/` | `index.html`, `uf/` e sete tabelas |
-| `7_testes.py` | Saídas dos programas 2 a 5 | `dados/testes_de_robustez.csv` |
+| `7_testes.py` | Saídas dos programas 2 a 5 e modelos | `dados/testes_de_robustez.csv` |
 
 ```
 cd codigo
@@ -112,12 +123,14 @@ Conferência em 26/12/2026. Os programas 2 a 7 e `pesos.py` foram rodados do in�
 
 ## Versões
 
+**0.3** (26/12/2026). Entram o gráfico de recordes por mês do ano, a concordância com as estações por escala, o resultado sem a Amazônia Legal, a comparação da variabilidade com os modelos e as margens com 2.000 sorteios. O título passa a dar o período, 2016 a 2025. A versão 0.2 dizia que o painel erra onde os recordes acontecem. Os testes novos mostram que as estações, sem homogeneização, não permitem essa conclusão, e o texto mudou. Os valores são os mesmos.
+
 **0.2** (26/12/2026). Entram os testes de robustez. O ranking de municípios sai, porque a comparação com as estações mostrou que a contagem de cada cidade é pouco precisa, e o aviso passa a acompanhar o mapa e as fichas. As projeções ganham a leitura em contagem, e o texto delas foi refeito. Os valores são os mesmos da 0.1.
 
 **0.1** (26/12/2026). Primeira versão.
 
 ## Como citar
 
-QUEIROZ, Leonardo Rossatto. **Recordes de calor nos municípios do Brasil, 1970 a 2050**. Versão 0.2, preliminar. 2026. Disponível em: https://leorossatto-creator.github.io/recordes_calor/.
+QUEIROZ, Leonardo Rossatto. **Recordes de calor nos municípios do Brasil, 1970 a 2050**. Versão 0.3, preliminar. 2026. Disponível em: https://leorossatto-creator.github.io/recordes_calor/.
 
 Licença [CC BY 4.0](LICENSE).

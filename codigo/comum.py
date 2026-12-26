@@ -1,4 +1,4 @@
-"""Constantes e funções usadas pelos programas 2 a 6."""
+"""Constantes e funções usadas pelos programas 2 a 7."""
 import json, pathlib
 import numpy as np
 from numba import njit, prange
@@ -38,6 +38,16 @@ def variabilidade(x):
     """Desvio-padrão em torno da tendência linear, [município, mês]; x [município, ano, mês]."""
     n = x.shape[1]; t = np.arange(n) - (n - 1) / 2; b = np.einsum('iym,y->im', x, t) / (t ** 2).sum()
     return (x - x.mean(1, keepdims=True) - b[:, None] * t[None, :, None]).std(1, ddof=2)
+
+
+def meses(n):
+    """Mês de cada dia do ano de um modelo, nos calendários de 360, 365 e 366 dias."""
+    return np.repeat(np.arange(12), 30) if n == 360 else (np.datetime64('%d-01-01' % (2001 if n == 365 else 2000)) + np.arange(n)).astype('datetime64[M]').astype(int) % 12
+
+
+def ano_modelo(P, m, x, y):
+    """Maior máxima e média das máximas de cada mês num ano de um modelo, em centésimos de °C, [município, mês]."""
+    a = np.load(P / 'nex' / f'{m}_{x}_{y}.npy'); k = meses(len(a)); return np.stack([a[k == q].max(0) for q in range(12)], 1), np.stack([a[k == q].mean(0) for q in range(12)], 1)
 
 
 @njit(parallel=True)

@@ -14,20 +14,11 @@ from comum import *
 
 P = pathlib.Path(sys.argv[1]); H81 = 1 / np.arange(1, 82)
 JAN = ((1980, 1989), (1990, 1999), (2000, 2009), (2010, 2019), (2016, 2025), (2031, 2040), (2041, 2050))
-
-
-def meses(n): return np.repeat(np.arange(12), 30) if n == 360 else (np.datetime64('%d-01-01' % (2001 if n == 365 else 2000)) + np.arange(n)).astype('datetime64[M]').astype(int) % 12
-
-
-def ano_modelo(m, x, y):
-    a = np.load(P / 'nex' / f'{m}_{x}_{y}.npy'); k = meses(len(a)); return np.stack([a[k == q].max(0) for q in range(12)], 1), np.stack([a[k == q].mean(0) for q in range(12)], 1)
-
-
 Q = {k: np.zeros((3, 12, len(JAN))) for k in 'hma'}; novo = np.zeros((3, 12, NM), bool); aq = np.full((3, 12, NM, 12), np.nan, 'f4'); freq = np.zeros((3, 12, 81)); sigma, dT = np.zeros(12), np.zeros(12)
 for i, m in enumerate(MODELOS):
-    hist = [ano_modelo(m, 'historical', y) for y in range(1970, 2015)]
+    hist = [ano_modelo(P, m, 'historical', y) for y in range(1970, 2015)]
     for c, x in enumerate(CENARIOS):
-        s = hist + [ano_modelo(m, x, y) for y in range(2015, 2051)]; X = np.stack([a for a, _ in s], 1); D = np.stack([b for _, b in s], 1) / 100; A = X[V].max(2)
+        s = hist + [ano_modelo(P, m, x, y) for y in range(2015, 2051)]; X = np.stack([a for a, _ in s], 1); D = np.stack([b for _, b in s], 1) / 100; A = X[V].max(2)
         for k, r in (('h', recorde(X[V])), ('m', recorde(D[V])), ('a', recorde(A))):
             f = r.reshape(len(V), 81, -1).mean((0, 2)); Q[k][c, i] = [razao(f, *j, h=H81) for j in JAN]
         freq[c, i] = recorde(X[V]).mean((0, 2))

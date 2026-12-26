@@ -1,6 +1,6 @@
 # Dicionário de dados
 
-Tabelas da versão 0.2. Todas usam ponto e vírgula como separador, vírgula como decimal e UTF-8 com BOM, e abrem no Excel em português. Em Python: `pd.read_csv(arquivo, sep=';', decimal=',', encoding='utf-8-sig')`, que também lê os arquivos `.gz`. São 5.570 municípios. Fernando de Noronha fica fora da grade.
+Tabelas da versão 0.3. Todas usam ponto e vírgula como separador, vírgula como decimal e UTF-8 com BOM, e abrem no Excel em português. Em Python: `pd.read_csv(arquivo, sep=';', decimal=',', encoding='utf-8-sig')`, que também lê os arquivos `.gz`. São 5.570 municípios. Fernando de Noronha fica fora da grade.
 
 | Arquivo | Linhas | Cada linha é |
 |---|---|---|
@@ -12,7 +12,7 @@ Tabelas da versão 0.2. Todas usam ponto e vírgula como separador, vírgula com
 | `razao_por_modelo.csv` | 252 | cenário, modelo e período |
 | `projecoes_por_modelo.csv` | 36 | cenário e modelo |
 | `conferencia_estacoes.csv` | 108 | estação convencional do INMET |
-| `testes_de_robustez.csv` | 320 | um número de um teste: `teste`, `caso`, `medida` e `valor` |
+| `testes_de_robustez.csv` | 660 | um número de um teste: `teste`, `caso`, `medida` e `valor` |
 
 ## `municipios.csv`
 

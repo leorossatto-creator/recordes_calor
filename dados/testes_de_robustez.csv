@@ -27,6 +27,7 @@ blocos;1 ano(s);razao_mensal_p2_5;0,3714
 blocos;1 ano(s);razao_mensal_p97_5;1,973
 blocos;1 ano(s);razao_mensal_maior;2,935
 blocos;1 ano(s);sorteios_iguais_ou_maiores;0
+blocos;1 ano(s);valor_p;0,0004998
 blocos;1 ano(s);ultima_decada_p2_5_pct;2,424
 blocos;1 ano(s);ultima_decada_p97_5_pct;44,02
 blocos;1 ano(s);ultima_decada_sorteios_iguais_ou_maiores;0
@@ -34,6 +35,7 @@ blocos;2 ano(s);razao_mensal_p2_5;0,2976
 blocos;2 ano(s);razao_mensal_p97_5;2,219
 blocos;2 ano(s);razao_mensal_maior;3,342
 blocos;2 ano(s);sorteios_iguais_ou_maiores;0
+blocos;2 ano(s);valor_p;0,0004998
 blocos;2 ano(s);ultima_decada_p2_5_pct;1,634
 blocos;2 ano(s);ultima_decada_p97_5_pct;45,35
 blocos;2 ano(s);ultima_decada_sorteios_iguais_ou_maiores;3
@@ -41,6 +43,7 @@ blocos;3 ano(s);razao_mensal_p2_5;0,2802
 blocos;3 ano(s);razao_mensal_p97_5;2,28
 blocos;3 ano(s);razao_mensal_maior;3,694
 blocos;3 ano(s);sorteios_iguais_ou_maiores;0
+blocos;3 ano(s);valor_p;0,0004998
 blocos;3 ano(s);ultima_decada_p2_5_pct;1,346
 blocos;3 ano(s);ultima_decada_p97_5_pct;49,08
 blocos;3 ano(s);ultima_decada_sorteios_iguais_ou_maiores;5
@@ -48,6 +51,7 @@ blocos;5 ano(s);razao_mensal_p2_5;0,2414
 blocos;5 ano(s);razao_mensal_p97_5;3,013
 blocos;5 ano(s);razao_mensal_maior;3,875
 blocos;5 ano(s);sorteios_iguais_ou_maiores;12
+blocos;5 ano(s);valor_p;0,006497
 blocos;5 ano(s);ultima_decada_p2_5_pct;1,077
 blocos;5 ano(s);ultima_decada_p97_5_pct;59,9
 blocos;5 ano(s);ultima_decada_sorteios_iguais_ou_maiores;27
@@ -67,7 +71,7 @@ pesos;área;razao_frio;0,4856
 pesos;área;mudanca_media_maximas_C;0,9552
 pesos;área;mudanca_setembro_C;1,863
 quando;ano a ano, 1980-2024;correlacao;0,9637
-quando;mês a mês, 2015-2024;correlacao;0,931
+quando;entre os 12 meses do ano, 2015-2024;correlacao;0,931
 onde;estação a estação, 2015-2024;correlacao;0,1023
 onde;estação a estação, 2015-2024;correlacao_sem_AM;0,2361
 onde;estação a estação, 2015-2024;n;108
@@ -225,11 +229,14 @@ margem;2016-2025;mediana_C;0,4306
 margem;2016-2025;acima_de_1C_pct;20,46
 margem;2016-2025;acima_de_2C_pct;3,571
 margem;2016-2025;idade_mediana_anos;12
-margem;2016-2025, média de 40 sorteios;recordes;1,331e+04
-margem;2016-2025, média de 40 sorteios;mediana_C;0,3686
-margem;2016-2025, média de 40 sorteios;acima_de_1C_pct;16,18
-margem;2016-2025, média de 40 sorteios;acima_de_2C_pct;2,924
-margem;2016-2025, média de 40 sorteios;idade_mediana_anos;24,82
+margem;2016-2025, 2.000 sorteios em blocos de 1 ano(s);mediana_C;0,365
+margem;2016-2025, 2.000 sorteios em blocos de 1 ano(s);p2_5_C;0,265
+margem;2016-2025, 2.000 sorteios em blocos de 1 ano(s);p97_5_C;0,465
+margem;2016-2025, 2.000 sorteios em blocos de 1 ano(s);valor_p;0,1064
+margem;2016-2025, 2.000 sorteios em blocos de 5 ano(s);mediana_C;0,355
+margem;2016-2025, 2.000 sorteios em blocos de 5 ano(s);p2_5_C;0,265
+margem;2016-2025, 2.000 sorteios em blocos de 5 ano(s);p97_5_C;0,455
+margem;2016-2025, 2.000 sorteios em blocos de 5 ano(s);valor_p;0,1179
 modelos, recordes mensais por município em dez anos;1980-1989;esperado;8,025
 modelos, recordes mensais por município em dez anos;1980-1989;observado;10,2
 modelos, recordes mensais por município em dez anos;1980-1989;leve_mediana;9,127
@@ -319,3 +326,336 @@ modelos;mudança da máxima do mês de 1970-89 para 2006-25, C;p90;1,085
 El Niño;razão observada em 2016-2025;todos_os_anos;3,704
 El Niño;razão observada em 2016-2025;sem_2015_16_e_2023_24;3,258
 El Niño;razão observada em 2016-2025;sem_os_cinco_eventos_mais_fortes;3,201
+áreas;país inteiro;n;5570
+áreas;país inteiro;razao_peso_municipio;3,704
+áreas;país inteiro;dia_mais_quente_pct_peso_municipio;64,2
+áreas;país inteiro;razao_peso_populacao;3,681
+áreas;país inteiro;dia_mais_quente_pct_peso_populacao;70,47
+áreas;país inteiro;razao_peso_area;4,841
+áreas;país inteiro;dia_mais_quente_pct_peso_area;71,94
+áreas;país inteiro;razao_setembro;6,345
+áreas;sem o Amazonas;n;5508
+áreas;sem o Amazonas;razao_peso_municipio;3,661
+áreas;sem o Amazonas;dia_mais_quente_pct_peso_municipio;64
+áreas;sem o Amazonas;razao_peso_populacao;3,611
+áreas;sem o Amazonas;dia_mais_quente_pct_peso_populacao;71,16
+áreas;sem o Amazonas;razao_peso_area;4,141
+áreas;sem o Amazonas;dia_mais_quente_pct_peso_area;67,82
+áreas;sem o Amazonas;razao_setembro;6,323
+áreas;sem a Amazônia Legal;n;4797
+áreas;sem a Amazônia Legal;razao_peso_municipio;3,613
+áreas;sem a Amazônia Legal;dia_mais_quente_pct_peso_municipio;63,12
+áreas;sem a Amazônia Legal;razao_peso_populacao;3,537
+áreas;sem a Amazônia Legal;dia_mais_quente_pct_peso_populacao;71,24
+áreas;sem a Amazônia Legal;razao_peso_area;3,773
+áreas;sem a Amazônia Legal;dia_mais_quente_pct_peso_area;67,29
+áreas;sem a Amazônia Legal;razao_setembro;6,359
+áreas;sem a região N;n;5120
+áreas;sem a região N;razao_peso_municipio;3,64
+áreas;sem a região N;dia_mais_quente_pct_peso_municipio;63,61
+áreas;sem a região N;razao_peso_populacao;3,564
+áreas;sem a região N;dia_mais_quente_pct_peso_populacao;71,43
+áreas;sem a região N;razao_peso_area;4,01
+áreas;sem a região N;dia_mais_quente_pct_peso_area;70,02
+áreas;sem a região N;razao_setembro;6,289
+áreas;sem a região NE;n;3777
+áreas;sem a região NE;razao_peso_municipio;4,226
+áreas;sem a região NE;dia_mais_quente_pct_peso_municipio;69,68
+áreas;sem a região NE;razao_peso_populacao;4,102
+áreas;sem a região NE;dia_mais_quente_pct_peso_populacao;75,8
+áreas;sem a região NE;razao_peso_area;5,231
+áreas;sem a região NE;dia_mais_quente_pct_peso_area;73,81
+áreas;sem a região NE;razao_setembro;7,698
+áreas;sem a região CO;n;5102
+áreas;sem a região CO;razao_peso_municipio;3,627
+áreas;sem a região CO;dia_mais_quente_pct_peso_municipio;63,17
+áreas;sem a região CO;razao_peso_populacao;3,635
+áreas;sem a região CO;dia_mais_quente_pct_peso_populacao;68,97
+áreas;sem a região CO;razao_peso_area;4,821
+áreas;sem a região CO;dia_mais_quente_pct_peso_area;69,47
+áreas;sem a região CO;razao_setembro;6,04
+áreas;sem a região SE;n;3902
+áreas;sem a região SE;razao_peso_municipio;3,401
+áreas;sem a região SE;dia_mais_quente_pct_peso_municipio;53,77
+áreas;sem a região SE;razao_peso_populacao;3,376
+áreas;sem a região SE;dia_mais_quente_pct_peso_populacao;56,63
+áreas;sem a região SE;razao_peso_area;4,917
+áreas;sem a região SE;dia_mais_quente_pct_peso_area;70,59
+áreas;sem a região SE;razao_setembro;5,609
+áreas;sem a região S;n;4379
+áreas;sem a região S;razao_peso_municipio;3,689
+áreas;sem a região S;dia_mais_quente_pct_peso_municipio;70,66
+áreas;sem a região S;razao_peso_populacao;3,703
+áreas;sem a região S;dia_mais_quente_pct_peso_populacao;75,97
+áreas;sem a região S;razao_peso_area;4,932
+áreas;sem a região S;dia_mais_quente_pct_peso_area;74,88
+áreas;sem a região S;razao_setembro;6,256
+áreas;só a Amazônia Legal;n;773
+áreas;só a Amazônia Legal;razao_peso_municipio;4,265
+áreas;só a Amazônia Legal;dia_mais_quente_pct_peso_municipio;70,89
+áreas;só a Amazônia Legal;razao_peso_populacao;4,635
+áreas;só a Amazônia Legal;dia_mais_quente_pct_peso_populacao;65,4
+áreas;só a Amazônia Legal;razao_peso_area;5,58
+áreas;só a Amazônia Legal;dia_mais_quente_pct_peso_area;75,16
+áreas;só a Amazônia Legal;razao_setembro;6,256
+escala;meses seguidos;correlacao_120_meses_2015_2024;0,9237
+escala;meses seguidos;correlacao_540_meses_1980_2024;0,9085
+escala;uma cidade;n;108
+escala;uma cidade;correlacao_no_tempo_mediana;0,5588
+escala;uma cidade;correlacao_entre_lugares;0,1023
+escala;uma cidade;diferenca_mediana_da_razao_pct;37,5
+escala;estado com três estações ou mais;n;13
+escala;estado com três estações ou mais;correlacao_no_tempo_mediana;0,8238
+escala;estado com três estações ou mais;correlacao_entre_lugares;-0,4073
+escala;estado com três estações ou mais;diferenca_mediana_da_razao_pct;24,24
+escala;região;n;5
+escala;região;correlacao_no_tempo_mediana;0,919
+escala;região;correlacao_entre_lugares;0,3902
+escala;região;diferenca_mediana_da_razao_pct;21,58
+escala;país;n;1
+escala;país;correlacao_no_tempo_mediana;0,9637
+escala;país;diferenca_mediana_da_razao_pct;4,638
+escala;1 estação(ões) mais próxima(s);raio_mediano_km;0
+escala;1 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,5588
+escala;1 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;37,5
+escala;2 estação(ões) mais próxima(s);raio_mediano_km;138,7
+escala;2 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,6791
+escala;2 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;28,12
+escala;3 estação(ões) mais próxima(s);raio_mediano_km;188,1
+escala;3 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,7158
+escala;3 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;24,26
+escala;5 estação(ões) mais próxima(s);raio_mediano_km;264,6
+escala;5 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,7822
+escala;5 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;19,84
+escala;8 estação(ões) mais próxima(s);raio_mediano_km;370,9
+escala;8 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,8289
+escala;8 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;17,78
+escala;12 estação(ões) mais próxima(s);raio_mediano_km;481,9
+escala;12 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,8565
+escala;12 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;14,35
+escala;20 estação(ões) mais próxima(s);raio_mediano_km;664,2
+escala;20 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,9006
+escala;20 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;10,26
+escala;30 estação(ões) mais próxima(s);raio_mediano_km;895,9
+escala;30 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,9303
+escala;30 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;8,737
+escala;50 estação(ões) mais próxima(s);raio_mediano_km;1257
+escala;50 estação(ões) mais próxima(s);correlacao_no_tempo_mediana;0,9468
+escala;50 estação(ões) mais próxima(s);diferenca_mediana_da_razao_pct;6,493
+escala;estações a até 100 km uma da outra;pares;22
+escala;estações a até 100 km uma da outra;correlacao_estacao_estacao;0,3592
+escala;estações a até 100 km uma da outra;p2_5;-0,07397
+escala;estações a até 100 km uma da outra;p97_5;0,6397
+escala;estações a até 100 km uma da outra;correlacao_painel_painel;0,6109
+escala;estações a até 150 km uma da outra;pares;65
+escala;estações a até 150 km uma da outra;correlacao_estacao_estacao;0,006032
+escala;estações a até 150 km uma da outra;p2_5;-0,2489
+escala;estações a até 150 km uma da outra;p97_5;0,3674
+escala;estações a até 150 km uma da outra;correlacao_painel_painel;0,4673
+escala;estações a até 250 km uma da outra;pares;187
+escala;estações a até 250 km uma da outra;correlacao_estacao_estacao;0,01195
+escala;estações a até 250 km uma da outra;p2_5;-0,1532
+escala;estações a até 250 km uma da outra;p97_5;0,1907
+escala;estações a até 250 km uma da outra;correlacao_painel_painel;0,3426
+escala;repetição da contagem entre meses pares e ímpares;estacao;0,7531
+escala;repetição da contagem entre meses pares e ímpares;painel;0,6126
+escala;quebras nas séries das estações, contra as três vizinhas (SNHT);estacoes_com_quebra;81
+escala;quebras nas séries das estações, contra as três vizinhas (SNHT);n;108
+escala;todas as estações;n;108
+escala;todas as estações;correlacao_do_aquecimento;0,4541
+escala;todas as estações;correlacao_dos_recordes;0,1023
+escala;terço mais homogêneo;n;36
+escala;terço mais homogêneo;correlacao_do_aquecimento;0,7379
+escala;terço mais homogêneo;correlacao_dos_recordes;0,03924
+escala;terço do meio;n;36
+escala;terço do meio;correlacao_do_aquecimento;0,5019
+escala;terço do meio;correlacao_dos_recordes;0,1882
+escala;terço menos homogêneo;n;36
+escala;terço menos homogêneo;correlacao_do_aquecimento;0,2633
+escala;terço menos homogêneo;correlacao_dos_recordes;0,08
+variação;desvio nas 108 cidades, 1970-2024, C;estacoes;1,182
+variação;desvio nas 108 cidades, 1970-2024, C;painel;1,11
+variação;desvio nas 108 cidades, 1970-2024, C;era5_land_sem_ajuste;1,146
+variação;desvio nas 108 cidades, 1970-2024, C;modelos_mediana;1,421
+variação;desvio nas 108 cidades, 1970-2024, C;modelos_menor;1,278
+variação;desvio nas 108 cidades, 1970-2024, C;modelos_maior;1,523
+variação;razão dos recordes nas 108 cidades, 2015-2024;estacoes;3,919
+variação;razão dos recordes nas 108 cidades, 2015-2024;painel;3,737
+variação;razão dos recordes nas 108 cidades, 2015-2024;modelos_mediana;1,89
+variação;razão dos recordes nas 108 cidades, 2015-2024;modelos_menor;0,905
+variação;razão dos recordes nas 108 cidades, 2015-2024;modelos_maior;2,393
+variação;desvio nas 108 cidades, 1970-2023, C;estacoes;1,178
+variação;desvio nas 108 cidades, 1970-2023, C;painel;1,11
+variação;desvio nas 108 cidades, 1970-2023, C;br_dwgd;1,137
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;observada;3,704
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;modelos_mediana;2,015
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;modelos_p10;1,368
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;modelos_p90;2,33
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_observada_mediana;2,373
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_observada_p10;1,64
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_variabilidade_observada_p90;2,598
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_observada_mediana;1,904
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_observada_p10;1,54
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_a_trajetoria_observada_p90;2,316
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_as_duas_mediana;2,196
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_as_duas_p10;1,851
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;com_as_duas_p90;2,55
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;painel_com_a_variabilidade_dos_modelos_mediana;3,265
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;painel_com_a_variabilidade_dos_modelos_p10;3,185
+variação;razão de 2016-2025 no cenário médio, curva de grau 1;painel_com_a_variabilidade_dos_modelos_p90;3,312
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;observada;3,704
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;modelos_mediana;2,015
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;modelos_p10;1,368
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;modelos_p90;2,33
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_observada_mediana;2,467
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_observada_p10;1,684
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_variabilidade_observada_p90;2,748
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_observada_mediana;2,138
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_observada_p10;1,872
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_a_trajetoria_observada_p90;2,314
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_as_duas_mediana;2,568
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_as_duas_p10;2,216
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;com_as_duas_p90;2,764
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;painel_com_a_variabilidade_dos_modelos_mediana;3,104
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;painel_com_a_variabilidade_dos_modelos_p10;2,985
+variação;razão de 2016-2025 no cenário médio, curva de grau 2;painel_com_a_variabilidade_dos_modelos_p90;3,157
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;observada;3,704
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;modelos_mediana;2,015
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;modelos_p10;1,368
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;modelos_p90;2,33
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_observada_mediana;2,447
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_observada_p10;1,686
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_variabilidade_observada_p90;2,733
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_observada_mediana;2,168
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_observada_p10;1,741
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_a_trajetoria_observada_p90;2,637
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_as_duas_mediana;2,682
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_as_duas_p10;2,106
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;com_as_duas_p90;3,193
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;painel_com_a_variabilidade_dos_modelos_mediana;3,126
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;painel_com_a_variabilidade_dos_modelos_p10;2,999
+variação;razão de 2016-2025 no cenário médio, curva de grau 3;painel_com_a_variabilidade_dos_modelos_p90;3,161
+setembro;jan, sorteio em blocos de 1 ano(s);razao;2,486
+setembro;jan, sorteio em blocos de 1 ano(s);p97_5;2,395
+setembro;jan, sorteio em blocos de 1 ano(s);valor_p;0,01949
+setembro;jan, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,4118
+setembro;fev, sorteio em blocos de 1 ano(s);razao;2,396
+setembro;fev, sorteio em blocos de 1 ano(s);p97_5;2,657
+setembro;fev, sorteio em blocos de 1 ano(s);valor_p;0,04848
+setembro;fev, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,4513
+setembro;mar, sorteio em blocos de 1 ano(s);razao;2,588
+setembro;mar, sorteio em blocos de 1 ano(s);p97_5;2,317
+setembro;mar, sorteio em blocos de 1 ano(s);valor_p;0,01249
+setembro;mar, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,3538
+setembro;abr, sorteio em blocos de 1 ano(s);razao;2,673
+setembro;abr, sorteio em blocos de 1 ano(s);p97_5;2,443
+setembro;abr, sorteio em blocos de 1 ano(s);valor_p;0,01349
+setembro;abr, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,3228
+setembro;mai, sorteio em blocos de 1 ano(s);razao;4,357
+setembro;mai, sorteio em blocos de 1 ano(s);p97_5;3,514
+setembro;mai, sorteio em blocos de 1 ano(s);valor_p;0,003498
+setembro;mai, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,01999
+setembro;jun, sorteio em blocos de 1 ano(s);razao;3,821
+setembro;jun, sorteio em blocos de 1 ano(s);p97_5;2,755
+setembro;jun, sorteio em blocos de 1 ano(s);valor_p;0,0004998
+setembro;jun, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,05197
+setembro;jul, sorteio em blocos de 1 ano(s);razao;2,817
+setembro;jul, sorteio em blocos de 1 ano(s);p97_5;2,162
+setembro;jul, sorteio em blocos de 1 ano(s);valor_p;0,003498
+setembro;jul, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,2699
+setembro;ago, sorteio em blocos de 1 ano(s);razao;4,619
+setembro;ago, sorteio em blocos de 1 ano(s);p97_5;2,846
+setembro;ago, sorteio em blocos de 1 ano(s);valor_p;0,0004998
+setembro;ago, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,01149
+setembro;set, sorteio em blocos de 1 ano(s);razao;6,345
+setembro;set, sorteio em blocos de 1 ano(s);p97_5;2,863
+setembro;set, sorteio em blocos de 1 ano(s);valor_p;0,0004998
+setembro;set, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,0004998
+setembro;out, sorteio em blocos de 1 ano(s);razao;5,129
+setembro;out, sorteio em blocos de 1 ano(s);p97_5;3,685
+setembro;out, sorteio em blocos de 1 ano(s);valor_p;0,001999
+setembro;out, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,004498
+setembro;nov, sorteio em blocos de 1 ano(s);razao;3,542
+setembro;nov, sorteio em blocos de 1 ano(s);p97_5;3,792
+setembro;nov, sorteio em blocos de 1 ano(s);valor_p;0,03948
+setembro;nov, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,1019
+setembro;dez, sorteio em blocos de 1 ano(s);razao;3,674
+setembro;dez, sorteio em blocos de 1 ano(s);p97_5;2,616
+setembro;dez, sorteio em blocos de 1 ano(s);valor_p;0,002999
+setembro;dez, sorteio em blocos de 1 ano(s);valor_p_do_maior_dos_12_meses;0,07646
+setembro;jan, sorteio em blocos de 5 ano(s);razao;2,486
+setembro;jan, sorteio em blocos de 5 ano(s);p97_5;3,067
+setembro;jan, sorteio em blocos de 5 ano(s);valor_p;0,05047
+setembro;jan, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,3218
+setembro;fev, sorteio em blocos de 5 ano(s);razao;2,396
+setembro;fev, sorteio em blocos de 5 ano(s);p97_5;2,464
+setembro;fev, sorteio em blocos de 5 ano(s);valor_p;0,03198
+setembro;fev, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,3333
+setembro;mar, sorteio em blocos de 5 ano(s);razao;2,588
+setembro;mar, sorteio em blocos de 5 ano(s);p97_5;2,228
+setembro;mar, sorteio em blocos de 5 ano(s);valor_p;0,005497
+setembro;mar, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,3043
+setembro;abr, sorteio em blocos de 5 ano(s);razao;2,673
+setembro;abr, sorteio em blocos de 5 ano(s);p97_5;2,557
+setembro;abr, sorteio em blocos de 5 ano(s);valor_p;0,01699
+setembro;abr, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,2934
+setembro;mai, sorteio em blocos de 5 ano(s);razao;4,357
+setembro;mai, sorteio em blocos de 5 ano(s);p97_5;3,563
+setembro;mai, sorteio em blocos de 5 ano(s);valor_p;0,002499
+setembro;mai, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,08596
+setembro;jun, sorteio em blocos de 5 ano(s);razao;3,821
+setembro;jun, sorteio em blocos de 5 ano(s);p97_5;2,77
+setembro;jun, sorteio em blocos de 5 ano(s);valor_p;0,005997
+setembro;jun, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,1084
+setembro;jul, sorteio em blocos de 5 ano(s);razao;2,817
+setembro;jul, sorteio em blocos de 5 ano(s);p97_5;2,32
+setembro;jul, sorteio em blocos de 5 ano(s);valor_p;0,005497
+setembro;jul, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,2899
+setembro;ago, sorteio em blocos de 5 ano(s);razao;4,619
+setembro;ago, sorteio em blocos de 5 ano(s);p97_5;3,908
+setembro;ago, sorteio em blocos de 5 ano(s);valor_p;0,003998
+setembro;ago, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,05447
+setembro;set, sorteio em blocos de 5 ano(s);razao;6,345
+setembro;set, sorteio em blocos de 5 ano(s);p97_5;5,11
+setembro;set, sorteio em blocos de 5 ano(s);valor_p;0,005997
+setembro;set, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,005997
+setembro;out, sorteio em blocos de 5 ano(s);razao;5,129
+setembro;out, sorteio em blocos de 5 ano(s);p97_5;4,77
+setembro;out, sorteio em blocos de 5 ano(s);valor_p;0,01849
+setembro;out, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,03548
+setembro;nov, sorteio em blocos de 5 ano(s);razao;3,542
+setembro;nov, sorteio em blocos de 5 ano(s);p97_5;3,66
+setembro;nov, sorteio em blocos de 5 ano(s);valor_p;0,02999
+setembro;nov, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,1354
+setembro;dez, sorteio em blocos de 5 ano(s);razao;3,674
+setembro;dez, sorteio em blocos de 5 ano(s);p97_5;3,311
+setembro;dez, sorteio em blocos de 5 ano(s);valor_p;0,01299
+setembro;dez, sorteio em blocos de 5 ano(s);valor_p_do_maior_dos_12_meses;0,1154
+setembro;razão em cada ano;ano_2016;0,886
+setembro;razão em cada ano;ano_2017;2,878
+setembro;razão em cada ano;ano_2018;0,519
+setembro;razão em cada ano;ano_2019;13,24
+setembro;razão em cada ano;ano_2020;13,71
+setembro;razão em cada ano;ano_2021;12,34
+setembro;razão em cada ano;ano_2022;0,314
+setembro;razão em cada ano;ano_2023;13,63
+setembro;razão em cada ano;ano_2024;5,253
+setembro;razão em cada ano;ano_2025;1,217
+setembro;nas estações, 2015-2024;razao;6,758
+setembro;nas estações, 2015-2024;ano_com_mais_recordes;2023
+setembro;nas estações, 2015-2024;razao_sem_esse_ano;5,784
+setembro;região N;razao;6,982
+setembro;região N;ano_com_mais_recordes;2024
+setembro;região N;razao_sem_esse_ano;5,121
+setembro;região NE;razao;3,496
+setembro;região NE;ano_com_mais_recordes;2021
+setembro;região NE;razao_sem_esse_ano;2,03
+setembro;região CO;razao;9,676
+setembro;região CO;ano_com_mais_recordes;2019
+setembro;região CO;razao_sem_esse_ano;6,699
+setembro;região SE;razao;8,067
+setembro;região SE;ano_com_mais_recordes;2023
+setembro;região SE;razao_sem_esse_ano;6,126
+setembro;região S;razao;6,673
+setembro;região S;ano_com_mais_recordes;2019
+setembro;região S;razao_sem_esse_ano;4,924
